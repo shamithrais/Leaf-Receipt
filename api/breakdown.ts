@@ -16,14 +16,23 @@ const MAX_INPUT_LENGTH = 200;
 const FAST_BREAKDOWN_MODEL = 'gemini-3.5-flash-lite';
 
 const FOOD_NAMES = [
-  'rice', 'brown rice', 'wheat flour', 'pasta', 'bread', 'maize', 'barley', 'oats', 'millet', 'sorghum',
-  'lentils', 'black gram', 'chickpeas', 'soybeans', 'tofu', 'broad beans', 'green peas', 'green beans',
-  'potato', 'sweet potato', 'tomato', 'onion', 'garlic', 'ginger', 'carrot', 'cabbage', 'cauliflower',
-  'spinach', 'eggplant', 'cucumber', 'capsicum', 'chili', 'black pepper', 'coconut', 'coconut oil',
-  'sunflower oil', 'groundnut oil', 'mustard oil', 'palm oil', 'olive oil', 'peanut', 'cashew', 'almond',
-  'apple', 'banana', 'mango', 'orange', 'lemon', 'sugar', 'coffee', 'tea', 'chocolate', 'milk', 'yogurt',
-  'butter', 'cheese', 'paneer', 'egg', 'chicken', 'mutton', 'pork', 'beef', 'oat milk', 'soy milk',
-  'salt', 'curry leaves', 'cardamom', 'asafoetida',
+  "rice", "brown rice", "wheat flour", "pasta", "bread", "maize", "barley", "oats",
+  "millet", "sorghum", "lentils", "black gram", "chickpeas", "soybeans", "tofu", "broad beans",
+  "green peas", "green beans", "potato", "sweet potato", "tomato", "onion", "garlic", "ginger",
+  "carrot", "cabbage", "cauliflower", "spinach", "eggplant", "cucumber", "capsicum", "chili",
+  "black pepper", "coconut", "coconut oil", "sunflower oil", "groundnut oil", "mustard oil", "palm oil", "olive oil",
+  "peanut", "cashew", "almond", "apple", "banana", "mango", "orange", "lemon",
+  "sugar", "coffee", "tea", "chocolate", "milk", "yogurt", "butter", "cheese",
+  "paneer", "egg", "chicken", "mutton", "pork", "beef", "oat milk", "soy milk",
+  "salt", "curry leaves", "cardamom", "asafoetida", "sea salt", "quinoa", "buckwheat", "rye flour",
+  "sweet corn", "pigeon pea", "cowpea", "kidney beans", "mung bean", "broccoli", "pumpkin", "okra",
+  "lettuce", "asparagus", "artichoke", "grapes", "raisins", "pear", "peach", "plum",
+  "apricot", "cherry", "fig", "dates", "kiwi", "avocado", "guava", "papaya",
+  "strawberry", "pineapple", "watermelon", "pistachio", "walnut", "hazelnut", "chestnut", "sesame seed",
+  "mustard seed", "sunflower seed", "sesame oil", "soybean oil", "rapeseed oil", "linseed oil", "nutmeg", "mace",
+  "cinnamon", "cloves", "vanilla", "coriander seed", "fennel seed", "star anise", "turmeric", "dried chili",
+  "ghee", "goat meat", "sheep meat", "carp", "catfish", "tilapia", "shrimp", "salmon",
+  "orange juice", "apple juice", "beer", "beet sugar",
 ];
 
 const SYSTEM_INSTRUCTION = [

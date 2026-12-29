@@ -1,6 +1,16 @@
 {
   "rice": {
-    "aliases": ["white rice", "milled rice", "chawal", "akki", "basmati", "sona masoori", "idli rice", "dosa rice", "cooked rice"],
+    "aliases": [
+      "white rice",
+      "milled rice",
+      "chawal",
+      "akki",
+      "basmati",
+      "sona masoori",
+      "idli rice",
+      "dosa rice",
+      "cooked rice"
+    ],
     "cropName": "Asian rice (milled)",
     "plant": "Oryza sativa",
     "family": "Poaceae",
@@ -13,7 +23,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "brown rice": {
-    "aliases": ["husked rice", "unpolished rice", "red rice"],
+    "aliases": [
+      "husked rice",
+      "unpolished rice",
+      "red rice"
+    ],
     "cropName": "Asian rice (husked)",
     "plant": "Oryza sativa",
     "family": "Poaceae",
@@ -26,7 +40,16 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "wheat flour": {
-    "aliases": ["wheat", "atta", "maida", "gehu", "chapati flour", "roti flour", "flour", "all-purpose flour"],
+    "aliases": [
+      "wheat",
+      "atta",
+      "maida",
+      "gehu",
+      "chapati flour",
+      "roti flour",
+      "flour",
+      "all-purpose flour"
+    ],
     "cropName": "Bread wheat",
     "plant": "Triticum aestivum",
     "family": "Poaceae",
@@ -39,7 +62,16 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "pasta": {
-    "aliases": ["spaghetti", "macaroni", "noodles", "penne", "durum pasta", "semolina", "rava", "sooji"],
+    "aliases": [
+      "spaghetti",
+      "macaroni",
+      "noodles",
+      "penne",
+      "durum pasta",
+      "semolina",
+      "rava",
+      "sooji"
+    ],
     "cropName": "Durum wheat (pasta)",
     "plant": "Triticum durum",
     "family": "Poaceae",
@@ -52,7 +84,15 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "bread": {
-    "aliases": ["toast", "white bread", "wheat bread", "bun", "pav", "loaf", "pizza base"],
+    "aliases": [
+      "toast",
+      "white bread",
+      "wheat bread",
+      "bun",
+      "pav",
+      "loaf",
+      "pizza base"
+    ],
     "cropName": "Wheat (baked bread)",
     "plant": "Triticum aestivum",
     "family": "Poaceae",
@@ -65,7 +105,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "maize": {
-    "aliases": ["corn", "sweet corn", "makka", "cornmeal", "polenta", "cornflour", "bhutta"],
+    "aliases": [
+      "corn",
+      "makka",
+      "cornmeal",
+      "polenta",
+      "cornflour"
+    ],
     "cropName": "Maize (corn)",
     "plant": "Zea mays",
     "family": "Poaceae",
@@ -78,7 +124,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "barley": {
-    "aliases": ["jau", "pearl barley"],
+    "aliases": [
+      "jau",
+      "pearl barley"
+    ],
     "cropName": "Barley",
     "plant": "Hordeum vulgare",
     "family": "Poaceae",
@@ -91,7 +140,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "oats": {
-    "aliases": ["oatmeal", "rolled oats", "porridge"],
+    "aliases": [
+      "oatmeal",
+      "rolled oats",
+      "porridge"
+    ],
     "cropName": "Common oat",
     "plant": "Avena sativa",
     "family": "Poaceae",
@@ -104,7 +157,14 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "millet": {
-    "aliases": ["ragi", "bajra", "finger millet", "pearl millet", "kodo", "foxtail millet"],
+    "aliases": [
+      "ragi",
+      "bajra",
+      "finger millet",
+      "pearl millet",
+      "kodo",
+      "foxtail millet"
+    ],
     "cropName": "Millet",
     "plant": "Pennisetum glaucum",
     "family": "Poaceae",
@@ -117,7 +177,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "sorghum": {
-    "aliases": ["jowar", "great millet"],
+    "aliases": [
+      "jowar",
+      "great millet"
+    ],
     "cropName": "Sorghum",
     "plant": "Sorghum bicolor",
     "family": "Poaceae",
@@ -130,7 +193,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "lentils": {
-    "aliases": ["masoor", "masoor dal", "dal", "red lentils", "toor dal", "arhar dal", "pigeon pea", "moong dal", "mung dal"],
+    "aliases": [
+      "masoor",
+      "masoor dal",
+      "dal",
+      "red lentils",
+      "mung dal"
+    ],
     "cropName": "Lentil",
     "plant": "Lens culinaris",
     "family": "Fabaceae",
@@ -143,7 +212,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "black gram": {
-    "aliases": ["urad", "urad dal", "black lentil", "dry beans", "rajma", "kidney beans", "chawli", "beans"],
+    "aliases": [
+      "urad",
+      "urad dal",
+      "black lentil"
+    ],
     "cropName": "Dry beans / pulses",
     "plant": "Vigna mungo",
     "family": "Fabaceae",
@@ -156,7 +229,15 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "chickpeas": {
-    "aliases": ["chana", "chole", "garbanzo", "kabuli chana", "besan", "gram flour", "chana dal"],
+    "aliases": [
+      "chana",
+      "chole",
+      "garbanzo",
+      "kabuli chana",
+      "besan",
+      "gram flour",
+      "chana dal"
+    ],
     "cropName": "Chickpea",
     "plant": "Cicer arietinum",
     "family": "Fabaceae",
@@ -169,7 +250,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "soybeans": {
-    "aliases": ["soya", "soy", "edamame", "soy chunks", "soya chunks"],
+    "aliases": [
+      "soya",
+      "soy",
+      "edamame",
+      "soy chunks",
+      "soya chunks"
+    ],
     "cropName": "Soybean",
     "plant": "Glycine max",
     "family": "Fabaceae",
@@ -182,7 +269,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "tofu": {
-    "aliases": ["bean curd", "soya paneer"],
+    "aliases": [
+      "bean curd",
+      "soya paneer"
+    ],
     "cropName": "Soybean (curd)",
     "plant": "Glycine max",
     "family": "Fabaceae",
@@ -195,7 +285,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "broad beans": {
-    "aliases": ["fava beans", "fava", "bakla"],
+    "aliases": [
+      "fava beans",
+      "fava",
+      "bakla"
+    ],
     "cropName": "Broad bean",
     "plant": "Vicia faba",
     "family": "Fabaceae",
@@ -208,7 +302,12 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "green peas": {
-    "aliases": ["peas", "matar", "mutter", "fresh peas"],
+    "aliases": [
+      "peas",
+      "matar",
+      "mutter",
+      "fresh peas"
+    ],
     "cropName": "Garden pea (fresh)",
     "plant": "Pisum sativum",
     "family": "Fabaceae",
@@ -221,7 +320,12 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "green beans": {
-    "aliases": ["french beans", "beans", "string beans", "snap beans"],
+    "aliases": [
+      "french beans",
+      "beans",
+      "string beans",
+      "snap beans"
+    ],
     "cropName": "Common bean (fresh)",
     "plant": "Phaseolus vulgaris",
     "family": "Fabaceae",
@@ -234,7 +338,12 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "potato": {
-    "aliases": ["potatoes", "aloo", "batata", "spud"],
+    "aliases": [
+      "potatoes",
+      "aloo",
+      "batata",
+      "spud"
+    ],
     "cropName": "Potato",
     "plant": "Solanum tuberosum",
     "family": "Solanaceae",
@@ -247,7 +356,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "sweet potato": {
-    "aliases": ["shakarkandi", "yam"],
+    "aliases": [
+      "shakarkandi",
+      "yam"
+    ],
     "cropName": "Sweet potato",
     "plant": "Ipomoea batatas",
     "family": "Convolvulaceae",
@@ -260,7 +372,12 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "tomato": {
-    "aliases": ["tomatoes", "tamatar", "tomato sauce", "passata"],
+    "aliases": [
+      "tomatoes",
+      "tamatar",
+      "tomato sauce",
+      "passata"
+    ],
     "cropName": "Tomato",
     "plant": "Solanum lycopersicum",
     "family": "Solanaceae",
@@ -273,7 +390,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "onion": {
-    "aliases": ["onions", "pyaz", "pyaaz", "kanda", "shallot"],
+    "aliases": [
+      "onions",
+      "pyaz",
+      "pyaaz",
+      "kanda",
+      "shallot"
+    ],
     "cropName": "Bulb onion",
     "plant": "Allium cepa",
     "family": "Amaryllidaceae",
@@ -286,7 +409,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "garlic": {
-    "aliases": ["lahsun", "lasun"],
+    "aliases": [
+      "lahsun",
+      "lasun"
+    ],
     "cropName": "Garlic",
     "plant": "Allium sativum",
     "family": "Amaryllidaceae",
@@ -299,7 +425,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "ginger": {
-    "aliases": ["adrak", "fresh ginger"],
+    "aliases": [
+      "adrak",
+      "fresh ginger"
+    ],
     "cropName": "Ginger",
     "plant": "Zingiber officinale",
     "family": "Zingiberaceae",
@@ -312,7 +441,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "carrot": {
-    "aliases": ["carrots", "gajar"],
+    "aliases": [
+      "carrots",
+      "gajar"
+    ],
     "cropName": "Carrot",
     "plant": "Daucus carota",
     "family": "Apiaceae",
@@ -325,7 +457,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "cabbage": {
-    "aliases": ["patta gobhi", "bandh gobhi"],
+    "aliases": [
+      "patta gobhi",
+      "bandh gobhi"
+    ],
     "cropName": "Cabbage",
     "plant": "Brassica oleracea",
     "family": "Brassicaceae",
@@ -338,7 +473,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "cauliflower": {
-    "aliases": ["gobi", "gobhi", "phool gobhi", "broccoli"],
+    "aliases": [
+      "gobi",
+      "gobhi",
+      "phool gobhi"
+    ],
     "cropName": "Cauliflower",
     "plant": "Brassica oleracea",
     "family": "Brassicaceae",
@@ -351,7 +490,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "spinach": {
-    "aliases": ["palak", "saag", "leafy greens"],
+    "aliases": [
+      "palak",
+      "saag",
+      "leafy greens"
+    ],
     "cropName": "Spinach",
     "plant": "Spinacia oleracea",
     "family": "Amaranthaceae",
@@ -364,7 +507,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "eggplant": {
-    "aliases": ["brinjal", "baingan", "aubergine"],
+    "aliases": [
+      "brinjal",
+      "baingan",
+      "aubergine"
+    ],
     "cropName": "Eggplant (brinjal)",
     "plant": "Solanum melongena",
     "family": "Solanaceae",
@@ -377,7 +524,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "cucumber": {
-    "aliases": ["kheera", "kakdi", "cuke"],
+    "aliases": [
+      "kheera",
+      "kakdi",
+      "cuke"
+    ],
     "cropName": "Cucumber",
     "plant": "Cucumis sativus",
     "family": "Cucurbitaceae",
@@ -390,7 +541,12 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "capsicum": {
-    "aliases": ["bell pepper", "shimla mirch", "sweet pepper", "green pepper"],
+    "aliases": [
+      "bell pepper",
+      "shimla mirch",
+      "sweet pepper",
+      "green pepper"
+    ],
     "cropName": "Bell pepper (fresh)",
     "plant": "Capsicum annuum",
     "family": "Solanaceae",
@@ -403,7 +559,14 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "chili": {
-    "aliases": ["chilli", "red chili", "dry chilli", "mirch", "lal mirch", "green chili", "chili powder"],
+    "aliases": [
+      "chilli",
+      "red chili",
+      "dry chilli",
+      "mirch",
+      "green chili",
+      "chili powder"
+    ],
     "cropName": "Chilli pepper (dry)",
     "plant": "Capsicum annuum",
     "family": "Solanaceae",
@@ -416,7 +579,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "black pepper": {
-    "aliases": ["pepper", "kali mirch", "peppercorn"],
+    "aliases": [
+      "pepper",
+      "kali mirch",
+      "peppercorn"
+    ],
     "cropName": "Black pepper",
     "plant": "Piper nigrum",
     "family": "Piperaceae",
@@ -429,7 +596,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "coconut": {
-    "aliases": ["nariyal", "fresh coconut", "grated coconut", "coconut chutney", "copra"],
+    "aliases": [
+      "nariyal",
+      "fresh coconut",
+      "grated coconut",
+      "coconut chutney",
+      "copra"
+    ],
     "cropName": "Coconut",
     "plant": "Cocos nucifera",
     "family": "Arecaceae",
@@ -442,7 +615,9 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "coconut oil": {
-    "aliases": ["nariyal tel"],
+    "aliases": [
+      "nariyal tel"
+    ],
     "cropName": "Coconut oil",
     "plant": "Cocos nucifera",
     "family": "Arecaceae",
@@ -455,7 +630,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "sunflower oil": {
-    "aliases": ["cooking oil", "vegetable oil", "oil", "tel", "refined oil"],
+    "aliases": [
+      "cooking oil",
+      "vegetable oil",
+      "oil",
+      "tel",
+      "refined oil"
+    ],
     "cropName": "Sunflower oil",
     "plant": "Helianthus annuus",
     "family": "Asteraceae",
@@ -468,7 +649,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "groundnut oil": {
-    "aliases": ["peanut oil", "moongphali tel"],
+    "aliases": [
+      "peanut oil",
+      "moongphali tel"
+    ],
     "cropName": "Groundnut oil",
     "plant": "Arachis hypogaea",
     "family": "Fabaceae",
@@ -481,7 +665,9 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "mustard oil": {
-    "aliases": ["rapeseed oil", "canola oil", "sarson tel"],
+    "aliases": [
+      "sarson tel"
+    ],
     "cropName": "Rapeseed / mustard oil",
     "plant": "Brassica napus",
     "family": "Brassicaceae",
@@ -494,7 +680,9 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "palm oil": {
-    "aliases": ["palmolein"],
+    "aliases": [
+      "palmolein"
+    ],
     "cropName": "Oil palm",
     "plant": "Elaeis guineensis",
     "family": "Arecaceae",
@@ -507,7 +695,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "olive oil": {
-    "aliases": ["extra virgin olive oil", "evoo"],
+    "aliases": [
+      "extra virgin olive oil",
+      "evoo"
+    ],
     "cropName": "Olive oil",
     "plant": "Olea europaea",
     "family": "Oleaceae",
@@ -520,7 +711,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "peanut": {
-    "aliases": ["peanuts", "groundnut", "moongphali", "singdana", "peanut butter"],
+    "aliases": [
+      "peanuts",
+      "groundnut",
+      "moongphali",
+      "singdana",
+      "peanut butter"
+    ],
     "cropName": "Groundnut (peanut)",
     "plant": "Arachis hypogaea",
     "family": "Fabaceae",
@@ -533,7 +730,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "cashew": {
-    "aliases": ["cashews", "kaju", "cashew nut"],
+    "aliases": [
+      "cashews",
+      "kaju",
+      "cashew nut"
+    ],
     "cropName": "Cashew nut",
     "plant": "Anacardium occidentale",
     "family": "Anacardiaceae",
@@ -546,7 +747,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "almond": {
-    "aliases": ["almonds", "badam"],
+    "aliases": [
+      "almonds",
+      "badam"
+    ],
     "cropName": "Almond",
     "plant": "Prunus dulcis",
     "family": "Rosaceae",
@@ -559,7 +763,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "apple": {
-    "aliases": ["apples", "seb"],
+    "aliases": [
+      "apples",
+      "seb"
+    ],
     "cropName": "Apple",
     "plant": "Malus domestica",
     "family": "Rosaceae",
@@ -572,7 +779,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "banana": {
-    "aliases": ["bananas", "kela", "plantain"],
+    "aliases": [
+      "bananas",
+      "kela",
+      "plantain"
+    ],
     "cropName": "Banana",
     "plant": "Musa acuminata",
     "family": "Musaceae",
@@ -585,7 +796,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "mango": {
-    "aliases": ["mangoes", "aam"],
+    "aliases": [
+      "mangoes",
+      "aam"
+    ],
     "cropName": "Mango",
     "plant": "Mangifera indica",
     "family": "Anacardiaceae",
@@ -598,7 +812,10 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "orange": {
-    "aliases": ["oranges", "santra", "orange juice"],
+    "aliases": [
+      "oranges",
+      "santra"
+    ],
     "cropName": "Sweet orange",
     "plant": "Citrus × sinensis",
     "family": "Rutaceae",
@@ -611,7 +828,11 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "lemon": {
-    "aliases": ["lime", "nimbu", "lemon juice"],
+    "aliases": [
+      "lime",
+      "nimbu",
+      "lemon juice"
+    ],
     "cropName": "Lemon",
     "plant": "Citrus limon",
     "family": "Rutaceae",
@@ -624,7 +845,14 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "sugar": {
-    "aliases": ["cane sugar", "cheeni", "shakkar", "jaggery", "gur", "brown sugar"],
+    "aliases": [
+      "cane sugar",
+      "cheeni",
+      "shakkar",
+      "jaggery",
+      "gur",
+      "brown sugar"
+    ],
     "cropName": "Sugarcane (refined sugar)",
     "plant": "Saccharum officinarum",
     "family": "Poaceae",
@@ -637,7 +865,14 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "coffee": {
-    "aliases": ["filter coffee", "coffee powder", "espresso", "instant coffee", "coffee beans", "latte"],
+    "aliases": [
+      "filter coffee",
+      "coffee powder",
+      "espresso",
+      "instant coffee",
+      "coffee beans",
+      "latte"
+    ],
     "cropName": "Coffee (roasted)",
     "plant": "Coffea arabica",
     "family": "Rubiaceae",
@@ -650,7 +885,14 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "tea": {
-    "aliases": ["chai", "black tea", "green tea", "tea leaves", "chai patti", "assam tea"],
+    "aliases": [
+      "chai",
+      "black tea",
+      "green tea",
+      "tea leaves",
+      "chai patti",
+      "assam tea"
+    ],
     "cropName": "Tea (dry leaves)",
     "plant": "Camellia sinensis",
     "family": "Theaceae",
@@ -663,7 +905,12 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "chocolate": {
-    "aliases": ["dark chocolate", "cocoa", "cocoa powder", "choco"],
+    "aliases": [
+      "dark chocolate",
+      "cocoa",
+      "cocoa powder",
+      "choco"
+    ],
     "cropName": "Cacao (chocolate)",
     "plant": "Theobroma cacao",
     "family": "Malvaceae",
@@ -676,7 +923,13 @@
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   },
   "milk": {
-    "aliases": ["cow milk", "whole milk", "doodh", "dairy milk", "cream"],
+    "aliases": [
+      "cow milk",
+      "whole milk",
+      "doodh",
+      "dairy milk",
+      "cream"
+    ],
     "cropName": "Cow's milk (animal product)",
     "plant": "Bos taurus (fed pasture, maize & soy)",
     "family": "Animal product · Dairy",
@@ -689,7 +942,14 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "yogurt": {
-    "aliases": ["curd", "dahi", "raita", "buttermilk", "chaas", "lassi"],
+    "aliases": [
+      "curd",
+      "dahi",
+      "raita",
+      "buttermilk",
+      "chaas",
+      "lassi"
+    ],
     "cropName": "Yogurt / curd (animal product)",
     "plant": "Bos taurus (fed pasture & grains)",
     "family": "Animal product · Dairy",
@@ -702,7 +962,9 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "butter": {
-    "aliases": ["makhan", "ghee", "clarified butter"],
+    "aliases": [
+      "makhan"
+    ],
     "cropName": "Butter / ghee (animal product)",
     "plant": "Bos taurus (dairy fat)",
     "family": "Animal product · Dairy",
@@ -715,7 +977,12 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "cheese": {
-    "aliases": ["mozzarella", "cheddar", "parmesan", "processed cheese"],
+    "aliases": [
+      "mozzarella",
+      "cheddar",
+      "parmesan",
+      "processed cheese"
+    ],
     "cropName": "Cheese (animal product)",
     "plant": "Bos taurus (curdled milk)",
     "family": "Animal product · Dairy",
@@ -728,7 +995,11 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "paneer": {
-    "aliases": ["cottage cheese", "panner", "indian cheese"],
+    "aliases": [
+      "cottage cheese",
+      "panner",
+      "indian cheese"
+    ],
     "cropName": "Paneer (animal product)",
     "plant": "Bos taurus (acid-set fresh curd)",
     "family": "Animal product · Dairy",
@@ -741,7 +1012,12 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48 (cheese proxy)"
   },
   "egg": {
-    "aliases": ["eggs", "anda", "omelette", "boiled egg"],
+    "aliases": [
+      "eggs",
+      "anda",
+      "omelette",
+      "boiled egg"
+    ],
     "cropName": "Chicken egg (animal product)",
     "plant": "Gallus gallus (fed maize & soy)",
     "family": "Animal product · Poultry",
@@ -754,7 +1030,13 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "chicken": {
-    "aliases": ["chicken breast", "chicken meat", "murgh", "poultry", "tandoori chicken"],
+    "aliases": [
+      "chicken breast",
+      "chicken meat",
+      "murgh",
+      "poultry",
+      "tandoori chicken"
+    ],
     "cropName": "Chicken meat (animal product)",
     "plant": "Gallus gallus (fed maize & soy)",
     "family": "Animal product · Poultry",
@@ -767,7 +1049,9 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "mutton": {
-    "aliases": ["lamb", "goat meat", "sheep meat", "gosht"],
+    "aliases": [
+      "gosht"
+    ],
     "cropName": "Sheep / lamb meat (animal product)",
     "plant": "Ovis aries (pasture & grain)",
     "family": "Animal product · Livestock",
@@ -780,7 +1064,12 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "pork": {
-    "aliases": ["bacon", "ham", "pig meat", "sausage"],
+    "aliases": [
+      "bacon",
+      "ham",
+      "pig meat",
+      "sausage"
+    ],
     "cropName": "Pig meat (animal product)",
     "plant": "Sus domesticus (fed cereals & soy)",
     "family": "Animal product · Livestock",
@@ -793,7 +1082,13 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "beef": {
-    "aliases": ["steak", "minced beef", "ground beef", "hamburger patty", "bovine"],
+    "aliases": [
+      "steak",
+      "minced beef",
+      "ground beef",
+      "hamburger patty",
+      "bovine"
+    ],
     "cropName": "Beef (animal product)",
     "plant": "Bos taurus (pasture, hay & grain)",
     "family": "Animal product · Livestock",
@@ -806,7 +1101,10 @@
     "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
   },
   "oat milk": {
-    "aliases": ["oat drink", "plant milk"],
+    "aliases": [
+      "oat drink",
+      "plant milk"
+    ],
     "cropName": "Oat drink (estimated)",
     "plant": "Avena sativa",
     "family": "Poaceae",
@@ -819,7 +1117,9 @@
     "source": "Derived from WFN Report 47 oat grain ratio"
   },
   "soy milk": {
-    "aliases": ["soya milk"],
+    "aliases": [
+      "soya milk"
+    ],
     "cropName": "Soy drink (estimated)",
     "plant": "Glycine max",
     "family": "Fabaceae",
@@ -832,20 +1132,30 @@
     "source": "Derived from WFN Report 47 soybean ratio"
   },
   "salt": {
-    "aliases": ["sea salt", "namak", "rock salt"],
-    "cropName": "Mineral salt",
+    "aliases": [
+      "table salt",
+      "namak",
+      "rock salt",
+      "sendha namak",
+      "pink salt",
+      "iodized salt"
+    ],
+    "cropName": "Refined table salt (NaCl)",
     "plant": "Not a plant (mineral)",
     "family": "Mineral",
     "category": "processed",
     "isAnimalProduct": false,
-    "processingLevel": "evaporated mineral",
-    "litresPerKg": null,
-    "defaultGrams": 2,
-    "fact": "Sea salt is harvested by evaporating seawater, not growing crops, so it has no agricultural water footprint entry in WFN reports.",
-    "source": "Not counted in WFN crop reports"
+    "processingLevel": "mined / vacuum-evaporated",
+    "litresPerKg": 11,
+    "defaultGrams": 3,
+    "fact": "Refined vacuum table salt uses ~11.3 L/kg of freshwater in industrial solution mining and processing (Zoutman LCA) — separate from solar sea salt (~0.18 L/kg).",
+    "source": "Zoutman / Ekopak LCA (11.3 m³/t vacuum PDV salt)"
   },
   "curry leaves": {
-    "aliases": ["kadi patta", "curry leaf"],
+    "aliases": [
+      "kadi patta",
+      "curry leaf"
+    ],
     "cropName": "Curry leaf",
     "plant": "Murraya koenigii",
     "family": "Rutaceae",
@@ -858,20 +1168,28 @@
     "source": "Not counted — absent from WFN Report 47"
   },
   "cardamom": {
-    "aliases": ["elaichi", "green cardamom"],
-    "cropName": "Cardamom",
+    "aliases": [
+      "elaichi",
+      "green cardamom",
+      "yalakki",
+      "elakkai",
+      "black cardamom"
+    ],
+    "cropName": "Cardamom (FAO 702 spice group)",
     "plant": "Elettaria cardamomum",
     "family": "Zingiberaceae",
     "category": "crop",
     "isAnimalProduct": false,
     "processingLevel": "dried pod",
-    "litresPerKg": null,
+    "litresPerKg": 34319,
     "defaultGrams": 2,
-    "fact": "Cardamom is in the ginger family and grows in shaded rainforest understories.",
-    "source": "Not counted — absent from WFN Report 47"
+    "fact": "One dried kg of cardamom takes ~34,319 L globally (grouped with nutmeg & mace in WFN FAO 702), though a pinch is only 1–2 g.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 702)"
   },
   "asafoetida": {
-    "aliases": ["hing"],
+    "aliases": [
+      "hing"
+    ],
     "cropName": "Asafoetida",
     "plant": "Ferula assa-foetida",
     "family": "Apiaceae",
@@ -882,5 +1200,1178 @@
     "defaultGrams": 1,
     "fact": "Hing is a dried latex resin tapped from the thick roots of a giant fennel-family plant.",
     "source": "Not counted — absent from WFN Report 47"
+  },
+  "sea salt": {
+    "aliases": [
+      "solar salt",
+      "coastal salt",
+      "samudri namak",
+      "flaky salt",
+      "kosher salt"
+    ],
+    "cropName": "Solar-evaporated sea salt",
+    "plant": "Not a plant (mineral)",
+    "family": "Mineral",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "solar-evaporated seawater",
+    "litresPerKg": 0.2,
+    "defaultGrams": 3,
+    "fact": "Solar sea salt evaporates seawater with sun and wind, needing just ~0.18 L/kg of freshwater for washing and packing (Zoutman LCA).",
+    "source": "Zoutman / Ekopak LCA (0.18 m³/t solar sea salt)"
+  },
+  "quinoa": {
+    "aliases": [
+      "keenwa",
+      "cooked quinoa",
+      "red quinoa",
+      "white quinoa"
+    ],
+    "cropName": "Quinoa (pseudocereal)",
+    "plant": "Chenopodium quinoa",
+    "family": "Amaranthaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "washed dry seed",
+    "litresPerKg": 4624,
+    "defaultGrams": 65,
+    "fact": "A hardy Andean seed rather than a grass, quinoa averages ~4,624 L/kg globally — mostly green rainwater on high plateaus.",
+    "source": "Global crop water footprint assessment (Mekonnen & Hoekstra framework)"
+  },
+  "buckwheat": {
+    "aliases": [
+      "kuttu",
+      "kuttu atta",
+      "kasha",
+      "soba",
+      "buckwheat groats"
+    ],
+    "cropName": "Buckwheat",
+    "plant": "Fagopyrum esculentum",
+    "family": "Polygonaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dry groats / flour",
+    "litresPerKg": 3142,
+    "defaultGrams": 60,
+    "fact": "Famous as Indian fasting flour (kuttu), buckwheat takes ~3,142 L/kg globally — 88% of it natural rainwater.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "rye flour": {
+    "aliases": [
+      "rye",
+      "rye bread flour",
+      "whole rye"
+    ],
+    "cropName": "Rye (flour)",
+    "plant": "Secale cereale",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "milled flour, dry",
+    "litresPerKg": 1930,
+    "defaultGrams": 60,
+    "fact": "Cold-hardy rye flour averages ~1,930 L/kg globally — close to wheat flour but grown largely on cool northern rain.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "sweet corn": {
+    "aliases": [
+      "green corn",
+      "corn kernels",
+      "boiled corn",
+      "baby corn",
+      "bhutta"
+    ],
+    "cropName": "Maize, green (sweet corn)",
+    "plant": "Zea mays",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh kernels on cob",
+    "litresPerKg": 700,
+    "defaultGrams": 80,
+    "fact": "Fresh sweet corn holds high moisture, averaging just ~700 L/kg globally compared to ~1,222 L/kg for dry maize grain.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "pigeon pea": {
+    "aliases": [
+      "toor dal",
+      "tur dal",
+      "arhar dal",
+      "tuvar dal",
+      "red gram",
+      "togari bele",
+      "tuvaram paruppu"
+    ],
+    "cropName": "Pigeon pea (toor dal)",
+    "plant": "Cajanus cajan",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "split dried pulse",
+    "litresPerKg": 5494,
+    "defaultGrams": 50,
+    "fact": "India’s everyday sambar and dal staple (toor/arhar) takes ~5,494 L/kg globally — 86% of it monsoon rainwater.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cowpea": {
+    "aliases": [
+      "lobia",
+      "black eyed pea",
+      "black-eyed pea",
+      "chawli",
+      "alasande",
+      "karamani"
+    ],
+    "cropName": "Cowpea (black-eyed pea)",
+    "plant": "Vigna unguiculata",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried bean",
+    "litresPerKg": 6906,
+    "defaultGrams": 50,
+    "fact": "Cowpeas average ~6,906 L/kg globally, yet 99% is green rainwater — barely 10 L/kg comes from irrigation.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "kidney beans": {
+    "aliases": [
+      "rajma",
+      "red kidney beans",
+      "dry beans",
+      "pinto beans",
+      "black beans",
+      "haricot beans",
+      "white beans"
+    ],
+    "cropName": "Common dry beans (rajma)",
+    "plant": "Phaseolus vulgaris",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried bean",
+    "litresPerKg": 5053,
+    "defaultGrams": 50,
+    "fact": "Dried kidney, black, and pinto beans share the WFN dry-bean benchmark of ~5,053 L/kg globally.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "mung bean": {
+    "aliases": [
+      "moong dal",
+      "green gram",
+      "moong",
+      "pesalu",
+      "hesaru bele",
+      "pachai payaru",
+      "yellow moong"
+    ],
+    "cropName": "Mung bean (moong dal)",
+    "plant": "Vigna radiata",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole or split dried pulse",
+    "litresPerKg": 4315,
+    "defaultGrams": 50,
+    "fact": "Fast-maturing green gram (moong) averages ~4,315 L/kg globally — slightly below lentils and toor dal.",
+    "source": "Global crop water footprint assessment (Mekonnen & Hoekstra framework)"
+  },
+  "broccoli": {
+    "aliases": [
+      "brocoli",
+      "green cauliflower",
+      "broccoli florets"
+    ],
+    "cropName": "Broccoli (with cauliflower group)",
+    "plant": "Brassica oleracea var. italica",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh florets",
+    "litresPerKg": 285,
+    "defaultGrams": 100,
+    "fact": "At just ~285 L/kg globally (WFN cauliflower & broccoli group), broccoli is one of the lowest-water veggies on your plate.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "pumpkin": {
+    "aliases": [
+      "squash",
+      "gourd",
+      "kaddu",
+      "bottle gourd",
+      "lauki",
+      "ash gourd",
+      "zucchini",
+      "kumbalakai",
+      "poosanikai"
+    ],
+    "cropName": "Pumpkins, squash & gourds",
+    "plant": "Cucurbita maxima",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh flesh",
+    "litresPerKg": 336,
+    "defaultGrams": 120,
+    "fact": "Pumpkins, squash, and gourds average ~336 L/kg globally — making sambar squash and kaddu very light on water.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "okra": {
+    "aliases": [
+      "bhindi",
+      "ladyfinger",
+      "ladies finger",
+      "bendakayi",
+      "vendakkai"
+    ],
+    "cropName": "Okra (bhindi)",
+    "plant": "Abelmoschus esculentus",
+    "family": "Malvaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh green pod",
+    "litresPerKg": 576,
+    "defaultGrams": 100,
+    "fact": "Heat-loving bhindi averages ~576 L/kg globally — 82% of it seasonal rainwater.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "lettuce": {
+    "aliases": [
+      "romaine",
+      "iceberg",
+      "salad leaves",
+      "lettuce leaves",
+      "chicory"
+    ],
+    "cropName": "Lettuce & chicory",
+    "plant": "Lactuca sativa",
+    "family": "Asteraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh leaf",
+    "litresPerKg": 237,
+    "defaultGrams": 60,
+    "fact": "Crisp lettuce is ~95% water inside yet takes just ~237 L/kg to grow — among the lightest crops in the WFN database.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "asparagus": {
+    "aliases": [
+      "asparagus spears",
+      "green asparagus",
+      "shatavari"
+    ],
+    "cropName": "Asparagus",
+    "plant": "Asparagus officinalis",
+    "family": "Asparagaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh young spear",
+    "litresPerKg": 2150,
+    "defaultGrams": 80,
+    "fact": "Delicate spring spears average ~2,150 L/kg globally — nearly 8× more water than broccoli.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "artichoke": {
+    "aliases": [
+      "globe artichoke",
+      "artichoke heart"
+    ],
+    "cropName": "Artichoke",
+    "plant": "Cynara cardunculus var. scolymus",
+    "family": "Asteraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh flower bud",
+    "litresPerKg": 818,
+    "defaultGrams": 100,
+    "fact": "Artichoke flower buds take ~818 L/kg globally — nearly 30% of it Mediterranean irrigation water.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "grapes": {
+    "aliases": [
+      "table grapes",
+      "angoor",
+      "green grapes",
+      "black grapes",
+      "drakshi",
+      "dratchai"
+    ],
+    "cropName": "Grapes (fresh table)",
+    "plant": "Vitis vinifera",
+    "family": "Vitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh berry cluster",
+    "litresPerKg": 608,
+    "defaultGrams": 120,
+    "fact": "Fresh table grapes average ~608 L/kg globally — far lower than dried raisins (~2,433 L/kg) because water is still inside the berry.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "raisins": {
+    "aliases": [
+      "kishmish",
+      "dried grapes",
+      "sultanas",
+      "onadhrakshi",
+      "ular dratchai",
+      "munakka"
+    ],
+    "cropName": "Raisins (dried grapes)",
+    "plant": "Vitis vinifera",
+    "family": "Vitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "sun-dried berry",
+    "litresPerKg": 2433,
+    "defaultGrams": 30,
+    "fact": "Drying ~4 kg of fresh grapes into 1 kg of raisins concentrates the water footprint to ~2,433 L/kg.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "pear": {
+    "aliases": [
+      "pears",
+      "nashpati",
+      "berikkai"
+    ],
+    "cropName": "Pear",
+    "plant": "Pyrus communis",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh pome fruit",
+    "litresPerKg": 922,
+    "defaultGrams": 150,
+    "fact": "Fresh pears take ~922 L/kg globally — just slightly above apples (822 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "peach": {
+    "aliases": [
+      "peaches",
+      "nectarine",
+      "nectarines",
+      "aadu"
+    ],
+    "cropName": "Peaches & nectarines",
+    "plant": "Prunus persica",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh stone fruit",
+    "litresPerKg": 910,
+    "defaultGrams": 140,
+    "fact": "Peaches and nectarines average ~910 L/kg globally — nearly matching pears and apples.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "plum": {
+    "aliases": [
+      "plums",
+      "aloo bukhara",
+      "alubukhara",
+      "prunes",
+      "sloes"
+    ],
+    "cropName": "Plums & sloes",
+    "plant": "Prunus domestica",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh stone fruit",
+    "litresPerKg": 2180,
+    "defaultGrams": 100,
+    "fact": "Plums average ~2,180 L/kg globally — more than double peaches because global orchard yields are lower.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "apricot": {
+    "aliases": [
+      "apricots",
+      "khubani",
+      "chuli",
+      "jardalu"
+    ],
+    "cropName": "Apricot",
+    "plant": "Prunus armeniaca",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh stone fruit",
+    "litresPerKg": 1287,
+    "defaultGrams": 100,
+    "fact": "Apricots average ~1,287 L/kg globally — with nearly 40% blue irrigation water in dry mountain valleys.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cherry": {
+    "aliases": [
+      "cherries",
+      "sweet cherry",
+      "sour cherry"
+    ],
+    "cropName": "Sweet cherry",
+    "plant": "Prunus avium",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh stone fruit",
+    "litresPerKg": 1604,
+    "defaultGrams": 100,
+    "fact": "Fresh sweet cherries take ~1,604 L/kg globally — almost double apples because each tiny fruit takes careful orchard care.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "fig": {
+    "aliases": [
+      "figs",
+      "anjeer",
+      "athipazham",
+      "attihannu",
+      "fresh fig"
+    ],
+    "cropName": "Fig (fresh)",
+    "plant": "Ficus carica",
+    "family": "Moraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh syconium fruit",
+    "litresPerKg": 3350,
+    "defaultGrams": 80,
+    "fact": "Figs average ~3,350 L/kg globally — nearly half of it blue irrigation water in dry Mediterranean and Deccan climates.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "dates": {
+    "aliases": [
+      "date",
+      "khajoor",
+      "khajur",
+      "medjool",
+      "kharjoora",
+      "perichampazham"
+    ],
+    "cropName": "Dates",
+    "plant": "Phoenix dactylifera",
+    "family": "Arecaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "semi-dried palm fruit",
+    "litresPerKg": 2277,
+    "defaultGrams": 40,
+    "fact": "Oasis dates take ~2,277 L/kg globally — and over half (55%) is blue groundwater/canal irrigation in arid deserts.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "kiwi": {
+    "aliases": [
+      "kiwifruit",
+      "kiwi fruit",
+      "chinese gooseberry"
+    ],
+    "cropName": "Kiwi fruit",
+    "plant": "Actinidia deliciosa",
+    "family": "Actinidiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh berry",
+    "litresPerKg": 514,
+    "defaultGrams": 100,
+    "fact": "Juicy kiwi fruit takes just ~514 L/kg globally — less water per kg than apples, oranges, or mangoes.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "avocado": {
+    "aliases": [
+      "butter fruit",
+      "makhan phal",
+      "guacamole",
+      "avocados"
+    ],
+    "cropName": "Avocado",
+    "plant": "Persea americana",
+    "family": "Lauraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh oily berry",
+    "litresPerKg": 1981,
+    "defaultGrams": 80,
+    "fact": "Rich, oily avocados take ~1,981 L/kg globally — over 4× more than papaya and 8× more than watermelon.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "guava": {
+    "aliases": [
+      "amrood",
+      "peru",
+      "seebehannu",
+      "koyyapazham",
+      "pink guava"
+    ],
+    "cropName": "Guava (FAO mango/guava group)",
+    "plant": "Psidium guajava",
+    "family": "Myrtaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tropical berry",
+    "litresPerKg": 1800,
+    "defaultGrams": 120,
+    "fact": "WFN groups guavas alongside mangoes & mangosteens at ~1,800 L/kg globally — 73% natural rainwater.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO group)"
+  },
+  "papaya": {
+    "aliases": [
+      "papita",
+      "parangi hannu",
+      "pappali",
+      "pawpaw"
+    ],
+    "cropName": "Papaya",
+    "plant": "Carica papaya",
+    "family": "Caricaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tropical fruit",
+    "litresPerKg": 460,
+    "defaultGrams": 150,
+    "fact": "Fast-growing papaya takes just ~460 L/kg globally — nearly a quarter the water of mango or avocado.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "strawberry": {
+    "aliases": [
+      "strawberries",
+      "fresh strawberry"
+    ],
+    "cropName": "Strawberry",
+    "plant": "Fragaria × ananassa",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh berry",
+    "litresPerKg": 347,
+    "defaultGrams": 100,
+    "fact": "Strawberries average ~347 L/kg globally — much lighter on water than apples (822 L/kg), though nearly a third is blue irrigation.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "pineapple": {
+    "aliases": [
+      "ananas",
+      "ananassu",
+      "annasi pazham"
+    ],
+    "cropName": "Pineapple",
+    "plant": "Ananas comosus",
+    "family": "Bromeliaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tropical fruit",
+    "litresPerKg": 255,
+    "defaultGrams": 130,
+    "fact": "Water-saving CAM leaves keep pineapple down at ~255 L/kg globally — 84% pure tropical rain.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "watermelon": {
+    "aliases": [
+      "tarbooz",
+      "kalingadi",
+      "tharpoosani",
+      "water melon"
+    ],
+    "cropName": "Watermelon",
+    "plant": "Citrullus lanatus",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh melon",
+    "litresPerKg": 235,
+    "defaultGrams": 200,
+    "fact": "Watermelon averages just ~235 L/kg globally — among the lowest-water sweet fruits you can slice in summer.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "pistachio": {
+    "aliases": [
+      "pistachios",
+      "pista"
+    ],
+    "cropName": "Pistachio",
+    "plant": "Pistacia vera",
+    "family": "Anacardiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "shelled nut kernel",
+    "litresPerKg": 11363,
+    "defaultGrams": 25,
+    "fact": "Pistachios average ~11,363 L/kg globally — and a massive 67% is blue irrigation water pumped in arid Iran and California.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "walnut": {
+    "aliases": [
+      "walnuts",
+      "akhrot",
+      "walnut kernel"
+    ],
+    "cropName": "Walnut (shelled)",
+    "plant": "Juglans regia",
+    "family": "Juglandaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "shelled kernel",
+    "litresPerKg": 9280,
+    "defaultGrams": 25,
+    "fact": "Shelled walnuts take ~9,280 L/kg globally — nearly 4× the water of peanuts, though less than almonds or cashews.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "hazelnut": {
+    "aliases": [
+      "hazelnuts",
+      "filbert",
+      "hazelnut spread base"
+    ],
+    "cropName": "Hazelnut (shelled)",
+    "plant": "Corylus avellana",
+    "family": "Betulaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "shelled kernel",
+    "litresPerKg": 10515,
+    "defaultGrams": 25,
+    "fact": "Shelled hazelnuts take ~10,515 L/kg globally — almost double the in-shell figure (5,258 L/kg) once husks are cracked off.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "chestnut": {
+    "aliases": [
+      "chestnuts",
+      "sweet chestnut",
+      "roasted chestnut"
+    ],
+    "cropName": "Chestnut",
+    "plant": "Castanea sativa",
+    "family": "Fagaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "raw starchy nut",
+    "litresPerKg": 2750,
+    "defaultGrams": 40,
+    "fact": "Starchy chestnuts use just ~2,750 L/kg globally — matching peanuts and under a fifth of almonds.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "sesame seed": {
+    "aliases": [
+      "sesame",
+      "til",
+      "white til",
+      "black til",
+      "ellu",
+      "tahini"
+    ],
+    "cropName": "Sesame seed (til)",
+    "plant": "Sesamum indicum",
+    "family": "Pedaliaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried oilseed",
+    "litresPerKg": 9371,
+    "defaultGrams": 15,
+    "fact": "Tiny oil-packed sesame seeds average ~9,371 L/kg globally — 90% natural rain, as hardy til grows in dry fields.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "mustard seed": {
+    "aliases": [
+      "mustard seeds",
+      "rai",
+      "sarson",
+      "sasive",
+      "kadugu",
+      "black mustard"
+    ],
+    "cropName": "Mustard seed (sarson / rai)",
+    "plant": "Brassica juncea",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried seed",
+    "litresPerKg": 2809,
+    "defaultGrams": 5,
+    "fact": "Tadka mustard seeds take ~2,809 L/kg globally — almost zero irrigation (blue water is just 1 L/kg!).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "sunflower seed": {
+    "aliases": [
+      "sunflower seeds",
+      "sooryakanthi beeja"
+    ],
+    "cropName": "Sunflower seed",
+    "plant": "Helianthus annuus",
+    "family": "Asteraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried seed kernel",
+    "litresPerKg": 3366,
+    "defaultGrams": 20,
+    "fact": "Whole sunflower seeds average ~3,366 L/kg globally — roughly half the water of pressed sunflower oil (6,792 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "sesame oil": {
+    "aliases": [
+      "gingelly oil",
+      "til oil",
+      "nalla ennai",
+      "ellu enne",
+      "toasted sesame oil"
+    ],
+    "cropName": "Sesame oil (gingelly)",
+    "plant": "Sesamum indicum",
+    "family": "Pedaliaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "pressed oil",
+    "litresPerKg": 21793,
+    "defaultGrams": 10,
+    "fact": "Pressing tiny sesame seeds yields ~43% oil, pushing sesame oil up to ~21,793 L/kg — the thirstiest cooking oil in WFN tables.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "soybean oil": {
+    "aliases": [
+      "soya oil",
+      "soy oil",
+      "refined soya oil"
+    ],
+    "cropName": "Soybean oil",
+    "plant": "Glycine max",
+    "family": "Fabaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "refined seed oil",
+    "litresPerKg": 4200,
+    "defaultGrams": 10,
+    "fact": "Soybean oil averages ~4,200 L/kg globally — far lower than olive, sesame, or sunflower oil because meal shares most of the footprint.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "rapeseed oil": {
+    "aliases": [
+      "canola oil",
+      "canola",
+      "colza oil"
+    ],
+    "cropName": "Rapeseed / canola oil",
+    "plant": "Brassica napus",
+    "family": "Brassicaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "pressed refined oil",
+    "litresPerKg": 4300,
+    "defaultGrams": 10,
+    "fact": "Rapeseed/canola oil takes ~4,300 L/kg globally — matching soybean oil and well below sunflower or olive oil.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "linseed oil": {
+    "aliases": [
+      "flaxseed oil",
+      "flax oil",
+      "alsi oil",
+      "alsi tel"
+    ],
+    "cropName": "Linseed (flaxseed) oil",
+    "plant": "Linum usitatissimum",
+    "family": "Linaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "refined oil",
+    "litresPerKg": 9415,
+    "defaultGrams": 10,
+    "fact": "Refined linseed/flax oil averages ~9,415 L/kg globally — 92% rainwater, roughly double canola or soybean oil.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "nutmeg": {
+    "aliases": [
+      "jaiphal",
+      "jathikai",
+      "japatri seed"
+    ],
+    "cropName": "Nutmeg (FAO 702 spice group)",
+    "plant": "Myristica fragrans",
+    "family": "Myristicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried inner seed",
+    "litresPerKg": 34319,
+    "defaultGrams": 1,
+    "fact": "Grouped with mace & cardamom in WFN FAO 702 at ~34,319 L/kg — though one grating is under half a gram.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 702)"
+  },
+  "mace": {
+    "aliases": [
+      "javitri",
+      "japatri",
+      "jathipathiri"
+    ],
+    "cropName": "Mace (FAO 702 spice group)",
+    "plant": "Myristica fragrans",
+    "family": "Myristicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried lacy aril",
+    "litresPerKg": 34319,
+    "defaultGrams": 1,
+    "fact": "The lacy crimson aril around nutmeg shares WFN FAO 702’s ~34,319 L/kg average — 89% monsoon rainwater.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 702)"
+  },
+  "cinnamon": {
+    "aliases": [
+      "dalchini",
+      "cassia",
+      "ceylon cinnamon",
+      "pattai",
+      "chakke"
+    ],
+    "cropName": "Cinnamon",
+    "plant": "Cinnamomum verum",
+    "family": "Lauraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried inner bark quill",
+    "litresPerKg": 15526,
+    "defaultGrams": 2,
+    "fact": "Cinnamon bark takes ~15,526 L/kg globally — 96% natural rainforest rain and virtually zero irrigation.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 693)"
+  },
+  "cloves": {
+    "aliases": [
+      "clove",
+      "laung",
+      "lavanga",
+      "krambu"
+    ],
+    "cropName": "Cloves",
+    "plant": "Syzygium aromaticum",
+    "family": "Myrtaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried unopened flower bud",
+    "litresPerKg": 61205,
+    "defaultGrams": 1,
+    "fact": "Cloves are one of the thirstiest spices per kg (~61,205 L/kg, 98% tropical rain) — luckily a single clove weighs just ~0.1 g.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 698)"
+  },
+  "vanilla": {
+    "aliases": [
+      "vanilla bean",
+      "vanilla pod",
+      "vanilla extract"
+    ],
+    "cropName": "Vanilla beans",
+    "plant": "Vanilla planifolia",
+    "family": "Orchidaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "cured dried orchid pod",
+    "litresPerKg": 126505,
+    "defaultGrams": 1,
+    "fact": "Cured vanilla holds the highest water footprint in WFN tables (~126,505 L/kg) — each single bean needs hand pollination and months of curing.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 692)"
+  },
+  "coriander seed": {
+    "aliases": [
+      "coriander",
+      "dhania",
+      "dhaniya",
+      "kothambari",
+      "kothamalli vidhai",
+      "coriander powder"
+    ],
+    "cropName": "Coriander seed (FAO 711 group)",
+    "plant": "Coriandrum sativum",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried split seed",
+    "litresPerKg": 8280,
+    "defaultGrams": 4,
+    "fact": "WFN groups coriander, fennel, anise & badian at ~8,280 L/kg globally — a 4 g spoon adds ~33 L to a curry.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711)"
+  },
+  "fennel seed": {
+    "aliases": [
+      "fennel",
+      "saunf",
+      "sompu",
+      "perunjeeragam",
+      "fennel seeds"
+    ],
+    "cropName": "Fennel seed (FAO 711 group)",
+    "plant": "Foeniculum vulgare",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried aromatic seed",
+    "litresPerKg": 8280,
+    "defaultGrams": 3,
+    "fact": "Fennel shares WFN FAO 711 (anise, badian, fennel, coriander) at ~8,280 L/kg globally.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711)"
+  },
+  "star anise": {
+    "aliases": [
+      "badian",
+      "chakri phool",
+      "annachi poo",
+      "star aniseed"
+    ],
+    "cropName": "Star anise / badian (FAO 711 group)",
+    "plant": "Illicium verum",
+    "family": "Schisandraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried star-shaped pod",
+    "litresPerKg": 8280,
+    "defaultGrams": 2,
+    "fact": "Star anise (badian) is counted inside WFN FAO 711 at ~8,280 L/kg globally — one whole pod weighs only ~1 g.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711)"
+  },
+  "turmeric": {
+    "aliases": [
+      "haldi",
+      "turmeric powder",
+      "arishina",
+      "manjal",
+      "curcuma",
+      "curry powder"
+    ],
+    "cropName": "Turmeric (Zingiberaceae proxy)",
+    "plant": "Curcuma longa",
+    "family": "Zingiberaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "boiled & dried rhizome powder",
+    "litresPerKg": 1657,
+    "defaultGrams": 3,
+    "fact": "Uses the WFN ginger benchmark (~1,657 L/kg, same Zingiberaceae rhizome family) as an explicit proxy — 92% monsoon rain.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011) WFN Report 47 ginger figure"
+  },
+  "dried chili": {
+    "aliases": [
+      "red chili powder",
+      "chilli powder",
+      "lal mirch",
+      "dry red chili",
+      "kashmiri chili",
+      "paprika"
+    ],
+    "cropName": "Chilies & peppers, dry",
+    "plant": "Capsicum annuum",
+    "family": "Solanaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "sun-dried pod / powder",
+    "litresPerKg": 7365,
+    "defaultGrams": 3,
+    "fact": "Sun-drying removes moisture, concentrating fresh chili into ~7,365 L/kg for dry red chili powder.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "ghee": {
+    "aliases": [
+      "clarified butter",
+      "desi ghee",
+      "thuppa",
+      "nei",
+      "cow ghee"
+    ],
+    "cropName": "Ghee (WFN butter proxy)",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "clarified milk fat",
+    "litresPerKg": 5553,
+    "defaultGrams": 10,
+    "fact": "Ghee uses the WFN butter benchmark (~5,553 L/kg) as an explicit proxy — every spoon concentrates feed water from dairy cattle.",
+    "source": "Proxy: Mekonnen & Hoekstra (2010) WFN Report 48 butter benchmark"
+  },
+  "goat meat": {
+    "aliases": [
+      "chevon",
+      "goat",
+      "korma goat",
+      "bakra meat"
+    ],
+    "cropName": "Goat meat (WFN Report 48)",
+    "plant": "Not a plant (livestock)",
+    "family": "Livestock",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "raw bone-in meat",
+    "litresPerKg": 5521,
+    "defaultGrams": 120,
+    "fact": "Goat meat (~5,521 L/kg) takes roughly half the water of sheep meat (~10,412 L/kg) and nearly a third of beef.",
+    "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
+  },
+  "sheep meat": {
+    "aliases": [
+      "lamb",
+      "sheep",
+      "lamb chop",
+      "lamb curry",
+      "roast lamb"
+    ],
+    "cropName": "Sheep meat (lamb)",
+    "plant": "Not a plant (livestock)",
+    "family": "Livestock",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "raw meat",
+    "litresPerKg": 10412,
+    "defaultGrams": 120,
+    "fact": "Sheep meat / lamb averages ~10,412 L/kg globally — nearly double goat meat (5,521 L/kg) due to heavier pasture feed intake.",
+    "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
+  },
+  "carp": {
+    "aliases": [
+      "rohu",
+      "catla",
+      "mrigal",
+      "common carp",
+      "grass carp",
+      "river fish",
+      "freshwater fish"
+    ],
+    "cropName": "Carp (farmed freshwater fish)",
+    "plant": "Not a plant (aquaculture)",
+    "family": "Aquaculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "edible fillet / cut",
+    "litresPerKg": 3520,
+    "defaultGrams": 130,
+    "fact": "Farmed carp (including rohu/catla polycultures) average ~3,520 L/kg edible weight across pond evaporation and feed (Gephart et al. 2021).",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "catfish": {
+    "aliases": [
+      "basa",
+      "pangasius",
+      "singhi",
+      "magur"
+    ],
+    "cropName": "Catfish (farmed freshwater fish)",
+    "plant": "Not a plant (aquaculture)",
+    "family": "Aquaculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "edible fillet",
+    "litresPerKg": 2090,
+    "defaultGrams": 130,
+    "fact": "Farmed catfish and basa average ~2,090 L/kg edible weight globally — less than carp or chicken.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "tilapia": {
+    "aliases": [
+      "nile tilapia",
+      "jalebi fish"
+    ],
+    "cropName": "Tilapia (farmed freshwater fish)",
+    "plant": "Not a plant (aquaculture)",
+    "family": "Aquaculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "edible fillet",
+    "litresPerKg": 1230,
+    "defaultGrams": 130,
+    "fact": "Omnivorous tilapia averages ~1,230 L/kg edible weight (Gephart et al. 2021) — under a third of chicken meat.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "shrimp": {
+    "aliases": [
+      "prawns",
+      "prawn",
+      "jhinga",
+      "siegadi",
+      "eral",
+      "tiger prawn",
+      "whiteleg shrimp"
+    ],
+    "cropName": "Shrimp / prawns (farmed brackish)",
+    "plant": "Not a plant (aquaculture)",
+    "family": "Aquaculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "peeled edible tail",
+    "litresPerKg": 220,
+    "defaultGrams": 100,
+    "fact": "Brackish coastal shrimp ponds use just ~220 L/kg direct farm-gate freshwater (Gephart et al. 2021) — excludes indirect coastal/feed impacts.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "salmon": {
+    "aliases": [
+      "atlantic salmon",
+      "salmon fillet",
+      "rawas proxy"
+    ],
+    "cropName": "Salmon (farmed marine net-pen)",
+    "plant": "Not a plant (aquaculture)",
+    "family": "Aquaculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "edible fillet",
+    "litresPerKg": 160,
+    "defaultGrams": 130,
+    "fact": "Marine net-pen salmon uses just ~160 L/kg direct freshwater at farm-gate (Gephart et al. 2021), excluding soy/grain feed crops.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "orange juice": {
+    "aliases": [
+      "fresh orange juice",
+      "oj",
+      "santra juice"
+    ],
+    "cropName": "Orange juice",
+    "plant": "Citrus × sinensis",
+    "family": "Rutaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "pressed juice",
+    "litresPerKg": 1000,
+    "defaultGrams": 200,
+    "fact": "One kg (litre) of orange juice takes ~1,000 L of water — nearly double whole oranges (560 L/kg) because half the fruit stays behind as peel & pulp.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "apple juice": {
+    "aliases": [
+      "fresh apple juice",
+      "cider",
+      "seb juice"
+    ],
+    "cropName": "Apple juice",
+    "plant": "Malus domestica",
+    "family": "Rosaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "pressed juice",
+    "litresPerKg": 1100,
+    "defaultGrams": 200,
+    "fact": "Apple juice averages ~1,100 L/kg (~190 L per glass) — about 34% more water per gram than eating a whole crisp apple.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "beer": {
+    "aliases": [
+      "lager",
+      "ale",
+      "pilsner",
+      "draft beer"
+    ],
+    "cropName": "Beer (barley brew)",
+    "plant": "Hordeum vulgare",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "fermented grain beverage",
+    "litresPerKg": 300,
+    "defaultGrams": 330,
+    "fact": "Because beer is ~93% water and brewed from rain-fed barley, it averages just ~300 L/kg (~75 L per 250 ml glass).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "beet sugar": {
+    "aliases": [
+      "sugar beet",
+      "european white sugar"
+    ],
+    "cropName": "Sugar (from sugar beet)",
+    "plant": "Beta vulgaris",
+    "family": "Amaranthaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "refined crystal sugar",
+    "litresPerKg": 935,
+    "defaultGrams": 10,
+    "fact": "Temperate beet sugar averages ~935 L/kg — nearly half the water of tropical cane sugar (1,782 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
   }
 }

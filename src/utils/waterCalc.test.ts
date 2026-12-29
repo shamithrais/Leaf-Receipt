@@ -195,8 +195,8 @@ test('every food in foods.json has crop details with valid green/blue/grey share
     assert.ok(detail.localNames.hi && detail.localNames.kn && detail.localNames.ta, `Missing localNames for ${key}`);
     assert.ok(detail.region && detail.season, `Missing region/season for ${key}`);
     const sum = detail.gbg[0] + detail.gbg[1] + detail.gbg[2];
-    if (foodsDb[key].litresPerKg === null && key === 'salt') {
-      assert.ok(sum === 0 || sum === 100, `Unexpected gbg sum for salt: ${sum}`);
+    if (foodsDb[key].litresPerKg === 0) {
+      assert.ok(sum === 0 || sum === 100, `Unexpected gbg sum for zero-freshwater item ${key}: ${sum}`);
     } else {
       assert.equal(sum, 100, `Expected gbg sum 100 for ${key}, got ${sum}`);
     }

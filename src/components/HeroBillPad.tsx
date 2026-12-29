@@ -2,6 +2,7 @@ import React, { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, ListPlus } from 'lucide-react';
 import { PRESET_MEALS } from '../data/sampleMeals';
+import { FOOD_NAMES_LIST } from '../utils/foods';
 import { MAX_INPUT_LENGTH } from '../utils/waterCalc';
 import { LeafStampSeal, MarginQuestionDoodle } from './HandIcons';
 
@@ -264,7 +265,7 @@ export function HeroBillPad({
 
       {/* Quiet secondary copy resting directly on the kraft table */}
       <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-sm font-medium text-[#2E2012]">
-        <span>68 ingredients checked</span>
+        <span>{FOOD_NAMES_LIST.length} ingredients checked</span>
         <span aria-hidden="true">·</span>
         <span>Zero logins</span>
         <span aria-hidden="true">·</span>

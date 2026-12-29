@@ -124,12 +124,25 @@ export function calculateLineLitres(
   if (litresPerKg === null || !Number.isFinite(litresPerKg) || !Number.isFinite(grams) || grams < 0) {
     return null;
   }
-  return Math.round(((grams / 1000) * litresPerKg) * 10) / 10;
+  const raw = (grams / 1000) * litresPerKg;
+  if (raw > 0 && raw < 0.01) {
+    return Math.max(0.001, Math.round(raw * 1000) / 1000);
+  }
+  if (raw > 0 && raw < 0.1) {
+    return Math.round(raw * 100) / 100;
+  }
+  return Math.round(raw * 10) / 10;
 }
 
 export function formatLitres(litres: number): string {
   if (litres >= 100) {
     return `${Math.round(litres).toLocaleString('en-US')} L`;
+  }
+  if (litres > 0 && litres < 0.01) {
+    return '< 0.01 L';
+  }
+  if (litres > 0 && litres < 0.1) {
+    return `${litres.toFixed(2)} L`;
   }
   if (litres === Math.floor(litres)) {
     return `${litres} L`;

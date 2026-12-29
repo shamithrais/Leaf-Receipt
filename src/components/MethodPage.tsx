@@ -177,9 +177,23 @@ export function MethodPage({ onBack, reducedMotion }: MethodPageProps) {
           <em>The green, blue and grey water footprint of farm animals and animal products.</em>{' '}
           UNESCO-IHE Value of Water Research Report Series No. 48.
         </p>
+        <p className="mt-1.5">
+          3. Gephart, J. A. et al. (2021).{' '}
+          <em>Environmental performance of blue foods.</em> Nature, 597, 360–365 (farm-gate
+          freshwater use for farmed carp, catfish, tilapia, shrimp, and salmon via Our World in Data).
+        </p>
+        <p className="mt-1.5">
+          4. Zoutman / Ekopak peer-reviewed industry LCA:{' '}
+          <em>~11.3 m³/t (11 L/kg)</em> freshwater for vacuum-evaporated mined table salt vs.{' '}
+          <em>~0.18 m³/t (0.2 L/kg)</em> for solar-evaporated sea salt.
+        </p>
         <p className="mt-2">
-          Paneer uses the WFN cheese benchmark (5,060 L/kg) as an explicit proxy; oat milk and soy milk
-          are derived from dry grain infusion ratios noted inside their Plant Passport.
+          Explicit group &amp; proxy notes: cardamom, nutmeg, and mace share WFN FAO 702 (34,319 L/kg);
+          coriander seed, fennel, and star anise share FAO 711 (8,280 L/kg); guava shares the FAO
+          mango/guava group (1,800 L/kg); turmeric uses ginger (1,657 L/kg) as a{' '}
+          <em>Zingiberaceae</em> rhizome proxy; ghee uses butter (5,553 L/kg) and paneer uses cheese
+          (5,060 L/kg) as WFN proxies; oat milk and soy milk are derived from dry grain infusion ratios
+          noted inside their Plant Passport.
         </p>
       </div>
     </motion.section>

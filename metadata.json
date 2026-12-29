@@ -1,0 +1,6 @@
+{
+  "name": "Leaf Receipt",
+  "description": "Every meal has a bill you never see. Type any food to print the plants and estimated water footprint behind it as a shop receipt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

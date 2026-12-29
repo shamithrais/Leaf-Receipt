@@ -1,0 +1,311 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F6DCD6;
+  --paper-alt: #F1E4CA;
+  --paper-edge: #E5C2BA;
+  --ink: #27348B;
+  --ink-muted: #46509A;
+  --print: #1F5C46;
+  --print-soft: rgba(31, 92, 70, 0.22);
+  --stamp: #B3263A;
+  --stamp-soft: rgba(179, 38, 58, 0.22);
+  --kraft: #B8946A;
+  --kraft-dark: #9B774E;
+  --table-shadow: #5C3E22;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--kraft);
+    color: var(--ink);
+    font-family: 'Hind', sans-serif;
+    min-height: 100%;
+    overflow-x: clip;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: 'Rozha One', Georgia, serif;
+}
+
+.font-hand {
+  font-family: 'Kalam', cursive;
+}
+
+.font-ui {
+  font-family: 'Hind', sans-serif;
+}
+
+/* Kraft table surface with subtle paper fiber SVG grain (no gradients) */
+.kraft-table {
+  background-color: var(--kraft);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.36  0 0 0 0 0.24  0 0 0 0 0.13  0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Kirana store bill paper with subtle fiber grain */
+.bill-paper {
+  background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.15  0 0 0 0 0.20  0 0 0 0 0.54  0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+  color: var(--ink);
+  box-shadow: 0 2px 0 rgba(92, 62, 34, 0.25), 8px 10px 0 rgba(92, 62, 34, 0.22);
+}
+
+/* Carbon copy paper for meal battle Copy B */
+.carbon-paper {
+  background-color: var(--paper-alt);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.12  0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
+  color: var(--ink);
+  box-shadow: 0 2px 0 rgba(92, 62, 34, 0.25), 8px 10px 0 rgba(92, 62, 34, 0.22);
+}
+
+/* Ruled notebook lines every 40px */
+.ruled-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 39px,
+    rgba(31, 92, 70, 0.2) 39px,
+    rgba(31, 92, 70, 0.2) 40px
+  );
+}
+
+/* Double-layer pad underneath hero bill book */
+.pad-stack {
+  box-shadow:
+    0 2px 0 #E7C2B9,
+    0 5px 0 #1F5C46,
+    0 8px 0 #F1CFC7,
+    0 11px 0 #D8B0A6,
+    10px 16px 0 rgba(92, 62, 34, 0.26);
+}
+
+/* Printed ticket buttons (>= 48px tall) */
+.ticket-btn {
+  min-height: 48px;
+  border: 2px solid var(--print);
+  transition: transform 110ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms ease, color 140ms ease;
+}
+
+.ticket-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.ticket-btn:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.ticket-btn-primary {
+  background-color: var(--print);
+  color: #FBF1EE;
+  box-shadow: 3px 3px 0 rgba(39, 52, 139, 0.32);
+}
+
+.ticket-btn-primary:hover:not(:disabled) {
+  background-color: #174635;
+}
+
+.ticket-btn-primary:active:not(:disabled) {
+  box-shadow: 1px 1px 0 rgba(39, 52, 139, 0.32);
+}
+
+.ticket-btn-secondary {
+  background-color: var(--paper);
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 rgba(39, 52, 139, 0.18);
+}
+
+.ticket-btn-secondary:hover:not(:disabled) {
+  background-color: #F0CBC3;
+}
+
+.ticket-btn-secondary:active:not(:disabled) {
+  box-shadow: 1px 1px 0 rgba(39, 52, 139, 0.18);
+}
+
+.ticket-btn-stamp {
+  background-color: var(--stamp);
+  color: #FBF1EE;
+  border-color: var(--stamp);
+  box-shadow: 3px 3px 0 rgba(39, 52, 139, 0.24);
+}
+
+.ticket-btn-stamp:hover:not(:disabled) {
+  background-color: #961E30;
+}
+
+/* Torn bottom edge using clip-path polygon (no gradient) */
+.torn-bottom {
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% calc(100% - 10px),
+    97% 100%, 94% calc(100% - 8px), 91% 100%, 87% calc(100% - 9px), 84% 100%,
+    80% calc(100% - 7px), 76% 100%, 72% calc(100% - 10px), 68% 100%, 64% calc(100% - 8px),
+    60% 100%, 56% calc(100% - 9px), 52% 100%, 48% calc(100% - 7px), 44% 100%,
+    40% calc(100% - 10px), 36% 100%, 32% calc(100% - 8px), 28% 100%, 24% calc(100% - 9px),
+    20% 100%, 16% calc(100% - 7px), 12% 100%, 8% calc(100% - 10px), 4% 100%,
+    0% calc(100% - 8px)
+  );
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly where horizontal swipe is used */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Strikethrough line animation for swapped item */
+.strike-draw {
+  position: relative;
+}
+
+.strike-draw::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: 46%;
+  height: 2.5px;
+  background-color: var(--stamp);
+  transform-origin: left center;
+  animation: drawStrike 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes drawStrike {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Loading pen scribble loop */
+@keyframes scribblePath {
+  0% {
+    stroke-dashoffset: 320;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -320;
+  }
+}
+
+.scribble-animate {
+  stroke-dasharray: 160 160;
+  animation: scribblePath 1.5s ease-in-out infinite;
+}
+
+/* Subtle horizontal margin pad for print bills */
+.bill-margin-rule {
+  position: relative;
+}
+
+.bill-margin-rule::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 24px;
+  width: 1px;
+  border-left: 1px solid rgba(179, 38, 58, 0.24);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .bill-margin-rule::before {
+    left: 12px;
+  }
+}
+
+/* Highlighted interactive perforation tear line */
+.tear-strip {
+  background-color: rgba(251, 241, 238, 0.92);
+  border-top: 2px dashed rgba(31, 92, 70, 0.72);
+  border-bottom: 1.5px dashed rgba(179, 38, 58, 0.42);
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.tear-strip:hover {
+  background-color: #F4E6C5;
+  border-top-color: var(--stamp);
+}
+
+.tear-strip:hover .scissor-nudge {
+  transform: translateX(6px) rotate(-8deg);
+}
+
+.scissor-nudge {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Subtle top serrated edge shown on the detached bottom stub */
+.stub-torn-top {
+  clip-path: polygon(
+    0% 8px, 4% 0%, 8% 8px, 12% 0%, 16% 7px, 20% 0%, 24% 8px, 28% 0%,
+    32% 7px, 36% 0%, 40% 8px, 44% 0%, 48% 7px, 52% 0%, 56% 8px, 60% 0%,
+    64% 7px, 68% 0%, 72% 8px, 76% 0%, 80% 7px, 84% 0%, 88% 8px, 92% 0%,
+    96% 7px, 100% 0%, 100% 100%, 0% 100%
+  );
+}
+
+/* School / Hostel Canteen Mode: crisp two-color printable slip */
+@media print {
+  body,
+  html,
+  .kraft-table {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #111111 !important;
+  }
+
+  header,
+  footer,
+  .no-print,
+  aside[aria-label="Cashier note"] {
+    display: none !important;
+  }
+
+  .bill-paper,
+  .carbon-paper {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border: 2px solid #111111 !important;
+    color: #111111 !important;
+    max-width: 100% !important;
+  }
+
+  .torn-bottom,
+  .stub-torn-top {
+    clip-path: none !important;
+  }
+}
+

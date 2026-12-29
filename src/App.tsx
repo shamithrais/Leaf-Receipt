@@ -35,6 +35,7 @@ import { MealBattleView } from './components/MealBattleView';
 import { DayRollView } from './components/DayRollView';
 import { MethodPage } from './components/MethodPage';
 import { PlantCashier } from './components/PlantCashier';
+import kiranaDeskBackdrop from './assets/images/kirana_desk_backdrop_1798537269329.jpg';
 
 const GITHUB_URL = import.meta.env.VITE_GITHUB_URL?.trim() || 'https://github.com';
 
@@ -389,13 +390,49 @@ export default function App() {
   const isStoryHero = screen === 'home' && !showMealPad;
 
   return (
-    <div className="kraft-table min-h-screen flex flex-col text-[var(--ink)]">
+    <div className={`kraft-table relative min-h-screen flex flex-col text-[var(--ink)]`}>
+      {/* Tactile sunlit kirana wooden countertop backdrop for bill-creation & receipt screens */}
+      {!isStoryHero && (
+        <div
+          aria-hidden="true"
+          className="no-print fixed inset-0 z-0 pointer-events-none overflow-hidden"
+        >
+          <img
+            src={kiranaDeskBackdrop}
+            alt=""
+            className="w-full h-full object-cover object-center scale-[1.01]"
+          />
+          {/* Subtle warm sunlit scrim keeps center calm and header/footer ink effortlessly legible */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'radial-gradient(ellipse 72% 72% at 50% 48%, rgba(246, 226, 198, 0.28) 0%, rgba(164, 126, 86, 0.14) 72%, rgba(92, 62, 34, 0.30) 100%)',
+            }}
+          />
+          <div
+            className="absolute inset-x-0 top-0 h-28"
+            style={{
+              background:
+                'linear-gradient(to bottom, rgba(246, 232, 206, 0.72) 0%, rgba(246, 232, 206, 0.28) 55%, rgba(246, 232, 206, 0) 100%)',
+            }}
+          />
+          <div
+            className="absolute inset-x-0 bottom-0 h-20"
+            style={{
+              background:
+                'linear-gradient(to top, rgba(242, 224, 194, 0.68) 0%, rgba(242, 224, 194, 0) 100%)',
+            }}
+          />
+        </div>
+      )}
+
       {/* Clean 3-zone top bar (floats over the 3D hero wood border at scrollY=0) */}
       <header
         className={`no-print w-full z-40 transition-colors ${
           isStoryHero
             ? 'absolute top-0 left-0 right-0 max-w-[1280px] mx-auto px-3 sm:px-8 h-[56px] sm:h-[60px] flex items-center justify-between gap-2 sm:gap-8 text-[#fff8e6]'
-            : 'max-w-[1120px] mx-auto px-2.5 sm:px-8 h-[60px] sm:h-[68px] flex items-center justify-between gap-2 sm:gap-8'
+            : 'relative max-w-[1120px] mx-auto px-2.5 sm:px-8 h-[60px] sm:h-[68px] flex items-center justify-between gap-2 sm:gap-8'
         }`}
         style={isStoryHero ? { textShadow: '0 1px 8px rgba(0,0,0,0.55)' } : undefined}
       >
@@ -529,12 +566,12 @@ export default function App() {
         </a>
       </header>
 
-      {/* Main workspace resting on the kraft table (full-bleed for StoryHero) */}
+      {/* Main workspace resting on the sunlit wooden table (full-bleed for StoryHero) */}
       <main
         className={
           isStoryHero
-            ? 'flex-1 w-full flex flex-col justify-start'
-            : 'flex-1 w-full max-w-[1120px] mx-auto px-4 sm:px-8 pt-4 sm:pt-8 pb-16 flex flex-col justify-start'
+            ? 'relative z-10 flex-1 w-full flex flex-col justify-start'
+            : 'relative z-10 flex-1 w-full max-w-[1120px] mx-auto px-4 sm:px-8 pt-4 sm:pt-8 pb-16 flex flex-col justify-start'
         }
       >
         <AnimatePresence mode="wait">
@@ -663,7 +700,7 @@ export default function App() {
       </main>
 
       {/* Quiet footer */}
-      <footer className="no-print w-full max-w-[1120px] mx-auto px-4 sm:px-8 pb-6 pt-2 text-center text-xs text-[#2E2012]/85 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <footer className="no-print relative z-10 w-full max-w-[1120px] mx-auto px-4 sm:px-8 pb-6 pt-2 text-center text-xs font-medium text-[#2E2012] flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
         <span>Data: Water Footprint Network (Mekonnen &amp; Hoekstra 2010–2011)</span>
         <span aria-hidden="true">·</span>
         <button

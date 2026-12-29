@@ -263,8 +263,8 @@ export function HeroBillPad({
         </div>
       </motion.section>
 
-      {/* Quiet secondary copy resting directly on the kraft table */}
-      <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-sm font-medium text-[#2E2012]">
+      {/* Quiet secondary copy resting cleanly on the sunlit wooden table */}
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-sm font-semibold text-[#2B1B0E] [text-shadow:0_1px_2px_rgba(255,244,224,0.7)]">
         <span>{FOOD_NAMES_LIST.length} ingredients checked</span>
         <span aria-hidden="true">·</span>
         <span>Zero logins</span>

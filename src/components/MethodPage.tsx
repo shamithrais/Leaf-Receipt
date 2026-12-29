@@ -188,12 +188,16 @@ export function MethodPage({ onBack, reducedMotion }: MethodPageProps) {
           <em>~0.18 m³/t (0.2 L/kg)</em> for solar-evaporated sea salt.
         </p>
         <p className="mt-2">
-          Explicit group &amp; proxy notes: cardamom, nutmeg, and mace share WFN FAO 702 (34,319 L/kg);
-          coriander seed, fennel, and star anise share FAO 711 (8,280 L/kg); guava shares the FAO
-          mango/guava group (1,800 L/kg); turmeric uses ginger (1,657 L/kg) as a{' '}
-          <em>Zingiberaceae</em> rhizome proxy; ghee uses butter (5,553 L/kg) and paneer uses cheese
-          (5,060 L/kg) as WFN proxies; oat milk and soy milk are derived from dry grain infusion ratios
-          noted inside their Plant Passport.
+          Explicit group &amp; proxy notes: cardamom, nutmeg, mace, and black cardamom share WFN FAO 702
+          (34,319 L/kg); coriander seed, cumin, caraway, fennel, anise, star anise, and juniper share
+          FAO 711 (8,280 L/kg); guava and mangosteen share the FAO mango/guava group (1,800 L/kg);
+          regional Indian vegetables absent as individual rows use the official WFN 2011 global
+          vegetables benchmark (~300 L/kg) and regional fruits use the global fruits benchmark
+          (~960 L/kg); turmeric uses ginger (1,657 L/kg) as a <em>Zingiberaceae</em> rhizome proxy;
+          ghee uses butter (5,553 L/kg) and paneer uses cheese (5,060 L/kg); milk drinks, coconut milk,
+          khoa, buttermilk, and masala blends use explicit ingredient ratios noted in their Plant
+          Passport. Wild marine capture fish, bivalves, and farmed seaweeds show 0 L/kg direct
+          freshwater.
         </p>
       </div>
     </motion.section>

@@ -5,7 +5,6 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence } from 'motion/react';
-import { Volume2, VolumeX } from 'lucide-react';
 import type {
   AppScreen,
   BreakdownApiResponse,
@@ -25,7 +24,6 @@ import {
   getCashierComment,
 } from './utils/waterCalc';
 import { loadDayRoll, saveDayRoll } from './utils/dayRoll';
-import { playPaperSound, playPenTickSound, playStampSound } from './utils/sound';
 import { HeroBillPad } from './components/HeroBillPad';
 import { StoryHero } from './components/StoryHero';
 import { AppLoader } from './components/AppLoader';
@@ -37,6 +35,8 @@ import { MealBattleView } from './components/MealBattleView';
 import { DayRollView } from './components/DayRollView';
 import { MethodPage } from './components/MethodPage';
 import { PlantCashier } from './components/PlantCashier';
+
+const GITHUB_URL = import.meta.env.VITE_GITHUB_URL?.trim() || 'https://github.com';
 
 function createItemId(prefix = 'item'): string {
   return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
@@ -59,7 +59,6 @@ export default function App() {
   const [wastePercent, setWastePercent] = useState(0);
   const [receiptScale, setReceiptScale] = useState(1);
   const [dayRollEntries, setDayRollEntries] = useState<DayRollEntry[]>(() => loadDayRoll());
-  const [soundEnabled, setSoundEnabled] = useState(false); // Off by default
   const [cashierVisible, setCashierVisible] = useState(true);
   const [skipBillIntro, setSkipBillIntro] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
@@ -117,7 +116,6 @@ export default function App() {
     if (next !== 'method' && next !== 'compare' && next !== 'dayroll') {
       setLastActiveScreen(next);
     }
-    playPaperSound(soundEnabled);
     setScreen(next);
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
   };
@@ -217,7 +215,6 @@ export default function App() {
       setQuery(exactPreset.query);
       setItems(exactPreset.items.map((it) => ({ ...it, id: createItemId('preset') })));
       setLastActiveScreen('edit');
-      playPaperSound(soundEnabled);
       setScreen('edit');
       return;
     }
@@ -241,7 +238,6 @@ export default function App() {
     setDishTitle(result.dishTitle);
     setItems(result.items);
     setLastActiveScreen('edit');
-    playPaperSound(soundEnabled);
     setScreen('edit');
   };
 
@@ -258,7 +254,6 @@ export default function App() {
     setQuery(preset.query);
     setItems(preset.items.map((it) => ({ ...it, id: createItemId('preset') })));
     setLastActiveScreen('edit');
-    playPaperSound(soundEnabled);
     setScreen('edit');
   };
 
@@ -282,7 +277,6 @@ export default function App() {
     setSkipBillIntro(false);
     setCashierVisible(true);
     setLastActiveScreen('bill');
-    playPaperSound(soundEnabled);
     setScreen('bill');
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
   };
@@ -301,7 +295,6 @@ export default function App() {
     }
     resetSwapState();
     setSkipBillIntro(true);
-    playPaperSound(soundEnabled);
   };
 
   const handleNewBill = () => {
@@ -341,7 +334,6 @@ export default function App() {
     };
 
     setDayRollEntries((prev) => [entry, ...prev].slice(0, 20));
-    playStampSound(soundEnabled);
   };
 
   const handleOpenDayRollMeal = (entry: DayRollEntry) => {
@@ -352,7 +344,6 @@ export default function App() {
     setItems(entry.items.map((it) => ({ ...it, id: createItemId('roll-open') })));
     setSkipBillIntro(true);
     setLastActiveScreen('bill');
-    playPaperSound(soundEnabled);
     setScreen('bill');
   };
 
@@ -364,7 +355,6 @@ export default function App() {
     setItems(nextItems.map((it) => ({ ...it, id: createItemId('cmp') })));
     setSkipBillIntro(false);
     setLastActiveScreen('bill');
-    playPaperSound(soundEnabled);
     setScreen('bill');
   };
 
@@ -392,7 +382,6 @@ export default function App() {
     setItems(mealItems.map((it) => ({ ...it, id: createItemId('story') })));
     setSkipBillIntro(true);
     setLastActiveScreen('bill');
-    playPaperSound(soundEnabled);
     setScreen('bill');
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
   };
@@ -518,20 +507,26 @@ export default function App() {
           </button>
         </nav>
 
-        <button
-          type="button"
-          onClick={() => setSoundEnabled((prev) => !prev)}
-          aria-pressed={soundEnabled}
-          aria-label={soundEnabled ? 'Mute paper and stamp sounds' : 'Enable paper and stamp sounds'}
+        <a
+          href={GITHUB_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open Leaf Receipt on GitHub"
           className={`w-8 h-8 sm:w-auto sm:min-h-[36px] sm:px-3 border inline-flex items-center justify-center gap-1.5 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
             isStoryHero
               ? 'border-[#fff8e6]/55 bg-transparent text-[#fff8e6] hover:bg-[#fff8e6]/15'
               : 'border-[#2E2012]/45 bg-[var(--paper)]/90 text-[#2E2012] hover:bg-[var(--paper)]'
           }`}
         >
-          {soundEnabled ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
-          <span className="hidden sm:inline">{soundEnabled ? 'Sound on' : 'Sound off'}</span>
-        </button>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 16 16"
+            className="w-4 h-4 fill-current shrink-0"
+          >
+            <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+          </svg>
+          <span className="hidden sm:inline">GitHub</span>
+        </a>
       </header>
 
       {/* Main workspace resting on the kraft table (full-bleed for StoryHero) */}
@@ -547,7 +542,6 @@ export default function App() {
             <StoryHero
               key="story-hero"
               onSkipToMyMeal={() => {
-                playPaperSound(soundEnabled);
                 setShowMealPad(true);
                 window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
               }}
@@ -594,7 +588,6 @@ export default function App() {
               onChangeItems={setItems}
               onPrintBill={handlePrintBill}
               onBack={() => navigateTo('home')}
-              onPlayTick={() => playPenTickSound(soundEnabled)}
               reducedMotion={reducedMotion}
             />
           )}
@@ -613,10 +606,7 @@ export default function App() {
               appliedSwap={appliedSwap}
               onApplySwap={handleApplySwap}
               onUndoSwap={handleUndoSwap}
-              onInspectLine={(line) => {
-                playPaperSound(soundEnabled);
-                setSelectedLineId(line.id);
-              }}
+              onInspectLine={(line) => setSelectedLineId(line.id)}
               onEditItems={() => {
                 resetSwapState();
                 navigateTo('edit');
@@ -626,8 +616,6 @@ export default function App() {
               onSaveToDay={handleSaveToDay}
               onWasteChange={setWastePercent}
               onScaleChange={setReceiptScale}
-              onPlayStamp={() => playStampSound(soundEnabled)}
-              onPlayPaper={() => playPaperSound(soundEnabled)}
               reducedMotion={reducedMotion}
               skipIntro={skipBillIntro}
             />
@@ -652,11 +640,9 @@ export default function App() {
               key="dayroll"
               entries={dayRollEntries}
               onRemoveEntry={(id) => {
-                playPaperSound(soundEnabled);
                 setDayRollEntries((prev) => prev.filter((e) => e.id !== id));
               }}
               onClearAll={() => {
-                playPaperSound(soundEnabled);
                 setDayRollEntries([]);
               }}
               onAddNewMeal={() => navigateTo('home')}

@@ -7,9 +7,8 @@
       "akki",
       "basmati",
       "sona masoori",
-      "idli rice",
       "dosa rice",
-      "cooked rice"
+      "arisi"
     ],
     "cropName": "Asian rice (milled)",
     "plant": "Oryza sativa",
@@ -26,7 +25,9 @@
     "aliases": [
       "husked rice",
       "unpolished rice",
-      "red rice"
+      "red rice",
+      "matta rice",
+      "kaikuthal arisi"
     ],
     "cropName": "Asian rice (husked)",
     "plant": "Oryza sativa",
@@ -43,12 +44,9 @@
     "aliases": [
       "wheat",
       "atta",
-      "maida",
-      "gehu",
       "chapati flour",
       "roti flour",
-      "flour",
-      "all-purpose flour"
+      "flour"
     ],
     "cropName": "Bread wheat",
     "plant": "Triticum aestivum",
@@ -67,10 +65,7 @@
       "macaroni",
       "noodles",
       "penne",
-      "durum pasta",
-      "semolina",
-      "rava",
-      "sooji"
+      "durum pasta"
     ],
     "cropName": "Durum wheat (pasta)",
     "plant": "Triticum durum",
@@ -108,8 +103,6 @@
     "aliases": [
       "corn",
       "makka",
-      "cornmeal",
-      "polenta",
       "cornflour"
     ],
     "cropName": "Maize (corn)",
@@ -158,12 +151,7 @@
   },
   "millet": {
     "aliases": [
-      "ragi",
-      "bajra",
-      "finger millet",
-      "pearl millet",
-      "kodo",
-      "foxtail millet"
+      "kodo"
     ],
     "cropName": "Millet",
     "plant": "Pennisetum glaucum",
@@ -194,11 +182,11 @@
   },
   "lentils": {
     "aliases": [
-      "masoor",
-      "masoor dal",
       "dal",
       "red lentils",
-      "mung dal"
+      "mung dal",
+      "brown lentil",
+      "green lentil"
     ],
     "cropName": "Lentil",
     "plant": "Lens culinaris",
@@ -215,7 +203,11 @@
     "aliases": [
       "urad",
       "urad dal",
-      "black lentil"
+      "black lentil",
+      "minapa pappu",
+      "uzhunnu",
+      "kalai dal",
+      "whole urad"
     ],
     "cropName": "Dry beans / pulses",
     "plant": "Vigna mungo",
@@ -233,10 +225,7 @@
       "chana",
       "chole",
       "garbanzo",
-      "kabuli chana",
-      "besan",
-      "gram flour",
-      "chana dal"
+      "kabuli chana"
     ],
     "cropName": "Chickpea",
     "plant": "Cicer arietinum",
@@ -253,7 +242,6 @@
     "aliases": [
       "soya",
       "soy",
-      "edamame",
       "soy chunks",
       "soya chunks"
     ],
@@ -306,7 +294,9 @@
       "peas",
       "matar",
       "mutter",
-      "fresh peas"
+      "fresh peas",
+      "batani",
+      "pattani"
     ],
     "cropName": "Garden pea (fresh)",
     "plant": "Pisum sativum",
@@ -357,8 +347,7 @@
   },
   "sweet potato": {
     "aliases": [
-      "shakarkandi",
-      "yam"
+      "shakarkandi"
     ],
     "cropName": "Sweet potato",
     "plant": "Ipomoea batatas",
@@ -394,8 +383,7 @@
       "onions",
       "pyaz",
       "pyaaz",
-      "kanda",
-      "shallot"
+      "kanda"
     ],
     "cropName": "Bulb onion",
     "plant": "Allium cepa",
@@ -427,7 +415,9 @@
   "ginger": {
     "aliases": [
       "adrak",
-      "fresh ginger"
+      "fresh ginger",
+      "shunti",
+      "inji"
     ],
     "cropName": "Ginger",
     "plant": "Zingiber officinale",
@@ -582,7 +572,9 @@
     "aliases": [
       "pepper",
       "kali mirch",
-      "peppercorn"
+      "peppercorn",
+      "kari menasu",
+      "milagu"
     ],
     "cropName": "Black pepper",
     "plant": "Piper nigrum",
@@ -600,8 +592,7 @@
       "nariyal",
       "fresh coconut",
       "grated coconut",
-      "coconut chutney",
-      "copra"
+      "coconut chutney"
     ],
     "cropName": "Coconut",
     "plant": "Cocos nucifera",
@@ -715,8 +706,7 @@
       "peanuts",
       "groundnut",
       "moongphali",
-      "singdana",
-      "peanut butter"
+      "singdana"
     ],
     "cropName": "Groundnut (peanut)",
     "plant": "Arachis hypogaea",
@@ -781,8 +771,7 @@
   "banana": {
     "aliases": [
       "bananas",
-      "kela",
-      "plantain"
+      "kela"
     ],
     "cropName": "Banana",
     "plant": "Musa acuminata",
@@ -829,7 +818,6 @@
   },
   "lemon": {
     "aliases": [
-      "lime",
       "nimbu",
       "lemon juice"
     ],
@@ -849,9 +837,9 @@
       "cane sugar",
       "cheeni",
       "shakkar",
-      "jaggery",
-      "gur",
-      "brown sugar"
+      "white sugar",
+      "sakkare",
+      "sarkarai"
     ],
     "cropName": "Sugarcane (refined sugar)",
     "plant": "Saccharum officinarum",
@@ -907,8 +895,6 @@
   "chocolate": {
     "aliases": [
       "dark chocolate",
-      "cocoa",
-      "cocoa powder",
       "choco"
     ],
     "cropName": "Cacao (chocolate)",
@@ -927,8 +913,7 @@
       "cow milk",
       "whole milk",
       "doodh",
-      "dairy milk",
-      "cream"
+      "dairy milk"
     ],
     "cropName": "Cow's milk (animal product)",
     "plant": "Bos taurus (fed pasture, maize & soy)",
@@ -946,9 +931,9 @@
       "curd",
       "dahi",
       "raita",
-      "buttermilk",
-      "chaas",
-      "lassi"
+      "mosaru",
+      "thayir",
+      "perugu"
     ],
     "cropName": "Yogurt / curd (animal product)",
     "plant": "Bos taurus (fed pasture & grains)",
@@ -981,7 +966,9 @@
       "mozzarella",
       "cheddar",
       "parmesan",
-      "processed cheese"
+      "processed cheese",
+      "feta",
+      "gouda"
     ],
     "cropName": "Cheese (animal product)",
     "plant": "Bos taurus (curdled milk)",
@@ -1172,8 +1159,7 @@
       "elaichi",
       "green cardamom",
       "yalakki",
-      "elakkai",
-      "black cardamom"
+      "elakkai"
     ],
     "cropName": "Cardamom (FAO 702 spice group)",
     "plant": "Elettaria cardamomum",
@@ -1279,7 +1265,6 @@
       "green corn",
       "corn kernels",
       "boiled corn",
-      "baby corn",
       "bhutta"
     ],
     "cropName": "Maize, green (sweet corn)",
@@ -1398,10 +1383,6 @@
       "squash",
       "gourd",
       "kaddu",
-      "bottle gourd",
-      "lauki",
-      "ash gourd",
-      "zucchini",
       "kumbalakai",
       "poosanikai"
     ],
@@ -2373,5 +2354,2856 @@
     "defaultGrams": 10,
     "fact": "Temperate beet sugar averages ~935 L/kg — nearly half the water of tropical cane sugar (1,782 L/kg).",
     "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "rava": {
+    "aliases": [
+      "sooji",
+      "suji",
+      "semolina",
+      "upma rava",
+      "bombay rava",
+      "bansi rava",
+      "idli rava",
+      "wheat rava",
+      "samba rava",
+      "chiroti rava",
+      "cream of wheat",
+      "farina"
+    ],
+    "cropName": "Semolina / rava (durum wheat)",
+    "plant": "Triticum durum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "coarse milled grain",
+    "litresPerKg": 1924,
+    "defaultGrams": 75,
+    "fact": "Coarse golden rava/sooji is milled from hard durum wheat at ~1,924 L/kg globally (WFN semolina benchmark) — distinct from fine wheat flour.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "maida": {
+    "aliases": [
+      "refined wheat flour",
+      "all-purpose flour",
+      "all purpose flour",
+      "white flour",
+      "cake flour",
+      "naan flour"
+    ],
+    "cropName": "Refined wheat flour (maida)",
+    "plant": "Triticum aestivum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "finely milled, bran removed",
+    "litresPerKg": 1849,
+    "defaultGrams": 70,
+    "fact": "Maida uses the WFN milled wheat flour benchmark (~1,849 L/kg globally) — removing the bran leaves pure soft endosperm.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "wheat grain": {
+    "aliases": [
+      "whole wheat",
+      "daliya",
+      "dalia",
+      "broken wheat",
+      "cracked wheat",
+      "lapsi",
+      "godhi",
+      "gehu"
+    ],
+    "cropName": "Whole wheat / daliya",
+    "plant": "Triticum aestivum",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole or cracked grain",
+    "litresPerKg": 1827,
+    "defaultGrams": 65,
+    "fact": "Whole or cracked wheat (daliya) averages ~1,827 L/kg globally — slightly below finely milled flour.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "wheat bran": {
+    "aliases": [
+      "chokar",
+      "bran"
+    ],
+    "cropName": "Wheat bran",
+    "plant": "Triticum aestivum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "milled outer husk coat",
+    "litresPerKg": 2036,
+    "defaultGrams": 20,
+    "fact": "Wheat bran carries ~2,036 L/kg in WFN Report 47 allocation tables.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "bulgur": {
+    "aliases": [
+      "couscous",
+      "burghul",
+      "parboiled wheat"
+    ],
+    "cropName": "Bulgur / couscous",
+    "plant": "Triticum durum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "steamed & dried durum grain",
+    "litresPerKg": 1924,
+    "defaultGrams": 70,
+    "fact": "Both bulgur and couscous come from durum wheat semolina (~1,924 L/kg globally).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "rice flour": {
+    "aliases": [
+      "akki hittu",
+      "chawal ka atta",
+      "arisi maavu",
+      "idiyappam flour",
+      "pathiri flour",
+      "appam flour",
+      "glutinous rice flour"
+    ],
+    "cropName": "Rice flour",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "finely milled dry flour",
+    "litresPerKg": 2628,
+    "defaultGrams": 70,
+    "fact": "WFN Report 47 places milled rice flour at ~2,628 L/kg — slightly above white rice grain due to milling loss.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "poha": {
+    "aliases": [
+      "flattened rice",
+      "beaten rice",
+      "avalakki",
+      "aval",
+      "chivda",
+      "atukulu",
+      "chira",
+      "kanda poha",
+      "red poha"
+    ],
+    "cropName": "Poha (flattened rice)",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "parboiled, rolled & dried flake",
+    "litresPerKg": 2497,
+    "defaultGrams": 60,
+    "fact": "Dry flattened poha comes directly from milled rice (~2,497 L/kg dry weight) — soaking adds weight quickly on the plate.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 milled rice"
+  },
+  "puffed rice": {
+    "aliases": [
+      "murmura",
+      "mandakki",
+      "pori",
+      "kurmura",
+      "mamra",
+      "muri",
+      "bhel"
+    ],
+    "cropName": "Puffed rice (murmura)",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "puffed dry grain",
+    "litresPerKg": 2497,
+    "defaultGrams": 30,
+    "fact": "Air-filled murmura is super light per bowl — even though dry rice is ~2,497 L/kg, a generous 30 g plate uses just ~75 L.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 milled rice"
+  },
+  "rice noodles": {
+    "aliases": [
+      "idiyappam",
+      "sevai",
+      "rice vermicelli",
+      "pad thai noodles",
+      "rice stick",
+      "shavige rice"
+    ],
+    "cropName": "Rice noodles / idiyappam",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "extruded dry rice strand",
+    "litresPerKg": 2628,
+    "defaultGrams": 75,
+    "fact": "Dry rice noodles & idiyappam strands carry the WFN rice flour benchmark (~2,628 L/kg dry weight).",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 rice flour"
+  },
+  "vermicelli": {
+    "aliases": [
+      "seviyan",
+      "semiya",
+      "wheat vermicelli",
+      "roasted vermicelli",
+      "shavige"
+    ],
+    "cropName": "Vermicelli (seviyan / semiya)",
+    "plant": "Triticum durum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "extruded dried durum strand",
+    "litresPerKg": 1924,
+    "defaultGrams": 65,
+    "fact": "Wheat vermicelli (semiya/seviyan) matches WFN durum semolina at ~1,924 L/kg globally.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 semolina"
+  },
+  "broken rice": {
+    "aliases": [
+      "idli rice",
+      "parboiled rice",
+      "boiled rice",
+      "kanji rice",
+      "sona broken",
+      "ponni rice",
+      "matta broken"
+    ],
+    "cropName": "Idli / broken parboiled rice",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "parboiled / broken milled grain",
+    "litresPerKg": 2497,
+    "defaultGrams": 75,
+    "fact": "WFN Report 47 places broken and milled white rice together at ~2,497 L/kg globally.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "paddy rice": {
+    "aliases": [
+      "unhusked rice",
+      "rough rice",
+      "dhan"
+    ],
+    "cropName": "Rice, paddy (unhusked)",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "raw unhusked grain",
+    "litresPerKg": 1673,
+    "defaultGrams": 75,
+    "fact": "Raw unhusked paddy averages ~1,673 L/kg — removing husk and bran raises milled rice to ~2,497 L/kg.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "rice groats": {
+    "aliases": [
+      "rice meal",
+      "rice rava",
+      "akki tari",
+      "idli rava rice",
+      "arisi rava"
+    ],
+    "cropName": "Rice rava / groats",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "coarse cracked rice grain",
+    "litresPerKg": 2230,
+    "defaultGrams": 70,
+    "fact": "Coarsely cracked rice rava/groats averages ~2,230 L/kg globally in WFN Report 47.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "maize flour": {
+    "aliases": [
+      "makki atta",
+      "makki ka atta",
+      "corn meal",
+      "masa harina",
+      "corn flour",
+      "cornmeal",
+      "polenta"
+    ],
+    "cropName": "Maize flour (makki atta)",
+    "plant": "Zea mays",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "milled dry grain flour",
+    "litresPerKg": 1253,
+    "defaultGrams": 70,
+    "fact": "Milled maize flour (makki atta / cornmeal) averages ~1,253 L/kg globally — one-third lower than wheat flour.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "besan": {
+    "aliases": [
+      "chickpea flour",
+      "kadale hittu",
+      "kadalai maavu",
+      "chana atta",
+      "garbanzo flour",
+      "gram flour"
+    ],
+    "cropName": "Besan (chickpea flour)",
+    "plant": "Cicer arietinum",
+    "family": "Fabaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "milled split chickpea flour",
+    "litresPerKg": 4177,
+    "defaultGrams": 60,
+    "fact": "Finely ground besan carries the WFN chickpea benchmark (~4,177 L/kg globally) — 79% natural rainwater.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 chickpeas"
+  },
+  "sabudana": {
+    "aliases": [
+      "tapioca pearls",
+      "sago",
+      "javvarisi",
+      "sabbakki",
+      "tapioca sago"
+    ],
+    "cropName": "Sabudana (tapioca pearls)",
+    "plant": "Manihot esculenta",
+    "family": "Euphorbiaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "gelatinized dried starch pearl",
+    "litresPerKg": 2818,
+    "defaultGrams": 60,
+    "fact": "WFN Report 47 places tapioca of cassava at ~2,818 L/kg — and 98% of it is green tropical rainfall.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cassava flour": {
+    "aliases": [
+      "tapioca flour",
+      "manioc flour",
+      "kappa podi"
+    ],
+    "cropName": "Cassava flour",
+    "plant": "Manihot esculenta",
+    "family": "Euphorbiaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "dried & milled root flour",
+    "litresPerKg": 1878,
+    "defaultGrams": 70,
+    "fact": "Dried cassava flour averages ~1,878 L/kg globally — 98% rainwater.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cassava starch": {
+    "aliases": [
+      "tapioca starch",
+      "manioc starch",
+      "arrowroot substitute"
+    ],
+    "cropName": "Tapioca / manioc starch",
+    "plant": "Manihot esculenta",
+    "family": "Euphorbiaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "refined extracted starch",
+    "litresPerKg": 2254,
+    "defaultGrams": 30,
+    "fact": "WFN Report 47 puts extracted manioc/tapioca starch at ~2,254 L/kg globally (98% green rain).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "ragi": {
+    "aliases": [
+      "nachni",
+      "kezhvaragu",
+      "ragi flour",
+      "ragi mudde",
+      "ragi malt",
+      "mandua",
+      "finger millet"
+    ],
+    "cropName": "Ragi (finger millet)",
+    "plant": "Eleusine coracana",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole grain or flour",
+    "litresPerKg": 4478,
+    "defaultGrams": 70,
+    "fact": "Grouped under WFN millet (~4,478 L/kg), ragi thrives on 94% pure rain with barely any groundwater pumping.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "bajra": {
+    "aliases": [
+      "sajje",
+      "kambu",
+      "bajra flour",
+      "bajri",
+      "pearl millet"
+    ],
+    "cropName": "Bajra (pearl millet)",
+    "plant": "Pennisetum glaucum",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole grain or flour",
+    "litresPerKg": 4478,
+    "defaultGrams": 70,
+    "fact": "Dryland bajra shares the WFN millet figure (~4,478 L/kg), growing on 94% rainwater across desert-edge farms.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "foxtail millet": {
+    "aliases": [
+      "kangni",
+      "navane",
+      "thinai",
+      "korralu",
+      "kakum"
+    ],
+    "cropName": "Foxtail millet",
+    "plant": "Setaria italica",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dehusked grain",
+    "litresPerKg": 4478,
+    "defaultGrams": 65,
+    "fact": "Foxtail millet (navane/thinai) uses the WFN millet benchmark (~4,478 L/kg, 94% rainwater).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "little millet": {
+    "aliases": [
+      "kutki",
+      "same",
+      "samai",
+      "sama"
+    ],
+    "cropName": "Little millet",
+    "plant": "Panicum sumatrense",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dehusked tiny grain",
+    "litresPerKg": 4478,
+    "defaultGrams": 65,
+    "fact": "Fast-growing little millet (same/samai) shares WFN’s millet average (~4,478 L/kg, 94% rainwater).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "barnyard millet": {
+    "aliases": [
+      "sanwa",
+      "oodalu",
+      "kuthiraivali",
+      "samak",
+      "vrat rice",
+      "bhagar"
+    ],
+    "cropName": "Barnyard millet",
+    "plant": "Echinochloa frumentacea",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dehusked grain",
+    "litresPerKg": 4478,
+    "defaultGrams": 65,
+    "fact": "Fasting-friendly barnyard millet (sanwa/kuthiraivali) shares WFN’s millet benchmark (~4,478 L/kg, 94% rain).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "kodo millet": {
+    "aliases": [
+      "kodra",
+      "arka",
+      "varagu",
+      "arikelu"
+    ],
+    "cropName": "Kodo millet",
+    "plant": "Paspalum scrobiculatum",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dehusked grain",
+    "litresPerKg": 4478,
+    "defaultGrams": 65,
+    "fact": "Hardy kodo millet (varagu/arka) uses WFN’s millet benchmark (~4,478 L/kg, 94% rainwater).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "proso millet": {
+    "aliases": [
+      "chena",
+      "baragu",
+      "panivaragu",
+      "broomcorn millet"
+    ],
+    "cropName": "Proso millet",
+    "plant": "Panicum miliaceum",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dehusked grain",
+    "litresPerKg": 4478,
+    "defaultGrams": 65,
+    "fact": "Proso millet (baragu/panivaragu) shares WFN’s millet benchmark (~4,478 L/kg, 94% rainwater).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (millet group: 4,478 L/kg)"
+  },
+  "chana dal": {
+    "aliases": [
+      "split bengal gram",
+      "bengal gram",
+      "kadale bele",
+      "kadalai paruppu",
+      "kala chana",
+      "brown chickpea",
+      "senagapappu"
+    ],
+    "cropName": "Chana dal (split bengal gram)",
+    "plant": "Cicer arietinum",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "split husked legume",
+    "litresPerKg": 4177,
+    "defaultGrams": 50,
+    "fact": "Split bengal gram (chana dal) shares WFN’s chickpea figure (~4,177 L/kg globally) — lower than lentils or toor dal.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "masoor dal": {
+    "aliases": [
+      "red lentil",
+      "pink lentil",
+      "orange lentil",
+      "split red lentil",
+      "masur dal",
+      "mysore paruppu",
+      "masoor"
+    ],
+    "cropName": "Masoor dal (red lentil)",
+    "plant": "Lens culinaris",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "split husked red lentil",
+    "litresPerKg": 5874,
+    "defaultGrams": 50,
+    "fact": "Split pink-orange masoor dal takes ~5,874 L/kg globally — 76% rainwater across cool winter plains.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "horse gram": {
+    "aliases": [
+      "kulthi",
+      "huruli",
+      "kollu",
+      "ulavalu",
+      "gahat"
+    ],
+    "cropName": "Horse gram (dryland pulse proxy)",
+    "plant": "Macrotyloma uniflorum",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole dried bean",
+    "litresPerKg": 6906,
+    "defaultGrams": 45,
+    "fact": "Proxied from WFN cowpea (~6,906 L/kg, 99% rain) — extreme dryland legume grown with virtually zero irrigation.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 cowpea (dryland pulse)"
+  },
+  "moth bean": {
+    "aliases": [
+      "matki",
+      "moth",
+      "turkish gram",
+      "madike"
+    ],
+    "cropName": "Moth bean / matki (dryland proxy)",
+    "plant": "Vigna aconitifolia",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole dried bean",
+    "litresPerKg": 6906,
+    "defaultGrams": 45,
+    "fact": "Proxied from WFN cowpea (~6,906 L/kg, 99% green rain) — desert-adapted Rajasthani/Maharashtrian staple.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 cowpea (dryland pulse)"
+  },
+  "white pea": {
+    "aliases": [
+      "vatana",
+      "safed matar",
+      "dry peas",
+      "dried peas",
+      "ragda",
+      "yellow peas"
+    ],
+    "cropName": "White / dried peas (vatana)",
+    "plant": "Pisum sativum",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried whole pea",
+    "litresPerKg": 4177,
+    "defaultGrams": 50,
+    "fact": "Proxied from WFN dry chickpea (~4,177 L/kg) until a standalone global dry-pea row is indexed.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 dry legume benchmark"
+  },
+  "field bean": {
+    "aliases": [
+      "avarekalu",
+      "hyacinth bean",
+      "sem",
+      "val",
+      "papdi",
+      "mochai",
+      "lima bean",
+      "double beans"
+    ],
+    "cropName": "Field bean / avarekalu (broad bean proxy)",
+    "plant": "Lablab purpureus",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh or dried bean",
+    "litresPerKg": 2018,
+    "defaultGrams": 60,
+    "fact": "Proxied from WFN broad beans (~2,018 L/kg globally) — a winter star across Karnataka and Maharashtra.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 broad beans"
+  },
+  "edamame": {
+    "aliases": [
+      "green soybean",
+      "edamame beans"
+    ],
+    "cropName": "Edamame (immature soybean)",
+    "plant": "Glycine max",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh green pod/seed",
+    "litresPerKg": 2145,
+    "defaultGrams": 70,
+    "fact": "Fresh edamame uses WFN soybean (~2,145 L/kg, 91% green rain).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cassava": {
+    "aliases": [
+      "kappa",
+      "yuca",
+      "manioc",
+      "tapioca root",
+      "maravalli kizhangu",
+      "maragenasu"
+    ],
+    "cropName": "Cassava (fresh root)",
+    "plant": "Manihot esculenta",
+    "family": "Euphorbiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh starchy root",
+    "litresPerKg": 564,
+    "defaultGrams": 120,
+    "fact": "Fresh cassava (kappa) averages just ~564 L/kg globally — 98% rain and virtually zero irrigation.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "dried cassava": {
+    "aliases": [
+      "cassava chips",
+      "dry kappa"
+    ],
+    "cropName": "Cassava, dried",
+    "plant": "Manihot esculenta",
+    "family": "Euphorbiaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "sun-dried sliced root",
+    "litresPerKg": 1610,
+    "defaultGrams": 60,
+    "fact": "Sun-drying removes water weight, concentrating fresh cassava (564 L/kg) to ~1,610 L/kg.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "yam": {
+    "aliases": [
+      "suran",
+      "jimikand",
+      "elephant foot yam",
+      "ratalu",
+      "senai kizhangu",
+      "suvarna gedde",
+      "chena yam"
+    ],
+    "cropName": "Yam (fresh tuber)",
+    "plant": "Dioscorea alata",
+    "family": "Dioscoreaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh starchy tuber",
+    "litresPerKg": 343,
+    "defaultGrams": 120,
+    "fact": "At just ~343 L/kg (99% green rain, 0 blue irrigation!), yam is one of the lowest-water staple carbs in the world.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "taro": {
+    "aliases": [
+      "arbi",
+      "colocasia",
+      "kesuvina gedde",
+      "cheppankizhangu",
+      "ghuiya",
+      "chamagadda"
+    ],
+    "cropName": "Taro / arbi (coco yam)",
+    "plant": "Colocasia esculenta",
+    "family": "Araceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh corm",
+    "litresPerKg": 606,
+    "defaultGrams": 100,
+    "fact": "Taro (arbi) averages ~606 L/kg globally — 97% natural monsoon rainfall.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "plantain": {
+    "aliases": [
+      "raw banana",
+      "kacha kela",
+      "vazhakkai",
+      "nendran",
+      "bale kai",
+      "cooking banana",
+      "banana chips base"
+    ],
+    "cropName": "Plantain (raw / cooking banana)",
+    "plant": "Musa × paradisiaca",
+    "family": "Musaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh starchy fruit",
+    "litresPerKg": 1602,
+    "defaultGrams": 120,
+    "fact": "Starchy cooking plantains average ~1,602 L/kg globally — double sweet dessert bananas (790 L/kg) due to lower yields.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "drumstick": {
+    "aliases": [
+      "moringa",
+      "sahjan",
+      "nuggekayi",
+      "murungakkai",
+      "shevga",
+      "munakkaya"
+    ],
+    "cropName": "Drumstick / moringa pod",
+    "plant": "Moringa oleifera",
+    "family": "Moringaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tender pod",
+    "litresPerKg": 300,
+    "defaultGrams": 80,
+    "fact": "Drought-hardy moringa uses WFN’s global vegetables benchmark (~300 L/kg) — individual crop absent from WFN Appendix.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "bitter gourd": {
+    "aliases": [
+      "karela",
+      "hagalkayi",
+      "pavakkai",
+      "bitter melon",
+      "karla"
+    ],
+    "cropName": "Bitter gourd (karela)",
+    "plant": "Momordica charantia",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh bumpy gourd",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — a light seasonal gourd.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "ridge gourd": {
+    "aliases": [
+      "turai",
+      "torai",
+      "heerekayi",
+      "peerkangai",
+      "beerakaya",
+      "luffa"
+    ],
+    "cropName": "Ridge gourd (turai)",
+    "plant": "Luffa acutangula",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh ribbed gourd",
+    "litresPerKg": 300,
+    "defaultGrams": 120,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — mostly rain-grown juicy monsoon gourd.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "bottle gourd": {
+    "aliases": [
+      "ghiya",
+      "dudhi",
+      "sorekai",
+      "surakkai",
+      "calabash",
+      "opo squash",
+      "sorakaya",
+      "lauki"
+    ],
+    "cropName": "Bottle gourd (lauki)",
+    "plant": "Lagenaria siceraria",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh juicy gourd",
+    "litresPerKg": 300,
+    "defaultGrams": 150,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — over 92% water inside.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "ash gourd": {
+    "aliases": [
+      "petha",
+      "winter melon",
+      "white gourd",
+      "boodu kumbalakai",
+      "vellai poosanikai",
+      "boodidha gummadikaya"
+    ],
+    "cropName": "Ash gourd (petha / winter melon)",
+    "plant": "Benincasa hispida",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh white flesh",
+    "litresPerKg": 300,
+    "defaultGrams": 150,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — light on water and stores for months.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "snake gourd": {
+    "aliases": [
+      "padwal",
+      "chichinda",
+      "padavalakayi",
+      "pudalangai",
+      "potlakaya"
+    ],
+    "cropName": "Snake gourd (padwal)",
+    "plant": "Trichosanthes cucumerina",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh slender gourd",
+    "litresPerKg": 300,
+    "defaultGrams": 120,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "ivy gourd": {
+    "aliases": [
+      "tindora",
+      "kundru",
+      "tendli",
+      "thondekai",
+      "kovakkai",
+      "dondakaya"
+    ],
+    "cropName": "Ivy gourd (tindora / kundru)",
+    "plant": "Coccinia grandis",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh small green gourd",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — yields heavily year-round on low water.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "pointed gourd": {
+    "aliases": [
+      "parwal",
+      "potol"
+    ],
+    "cropName": "Pointed gourd (parwal / potol)",
+    "plant": "Trichosanthes dioica",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh oval gourd",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "cluster beans": {
+    "aliases": [
+      "gavar",
+      "guar",
+      "gorikayi",
+      "kothavarangai",
+      "gawar phali"
+    ],
+    "cropName": "Cluster beans (gavar)",
+    "plant": "Cyamopsis tetragonoloba",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh narrow legume pod",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — famously drought-hardy.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "chow chow": {
+    "aliases": [
+      "chayote",
+      "seemebadane",
+      "seeme badanekayi",
+      "bangalore brinjal",
+      "iskus"
+    ],
+    "cropName": "Chow chow / chayote",
+    "plant": "Sechium edule",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh pear-shaped squash",
+    "litresPerKg": 300,
+    "defaultGrams": 120,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "radish": {
+    "aliases": [
+      "mooli",
+      "mullangi",
+      "daikon",
+      "white radish",
+      "red radish"
+    ],
+    "cropName": "Radish (mooli)",
+    "plant": "Raphanus sativus",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh crisp root",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — grows start-to-finish in 4–6 weeks.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "beetroot": {
+    "aliases": [
+      "beet",
+      "beets",
+      "chukandar"
+    ],
+    "cropName": "Beetroot",
+    "plant": "Beta vulgaris",
+    "family": "Amaranthaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh ruby root",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — low-water vibrant root veggie.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "turnip": {
+    "aliases": [
+      "shalgam",
+      "nookol",
+      "kohlrabi",
+      "knol khol",
+      "navilukosu"
+    ],
+    "cropName": "Turnip / kohlrabi",
+    "plant": "Brassica rapa",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh swollen bulb/root",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "mushroom": {
+    "aliases": [
+      "mushrooms",
+      "button mushroom",
+      "oyster mushroom",
+      "shiitake",
+      "portobello",
+      "khumbi",
+      "anabe",
+      "kaalan"
+    ],
+    "cropName": "Mushroom (cultivated fungus)",
+    "plant": "Agaricus bisporus (fungus)",
+    "family": "Agaricaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh fruiting cap",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — indoor compost beds avoid open-field evaporation.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "celery": {
+    "aliases": [
+      "celery stalk",
+      "celeriac"
+    ],
+    "cropName": "Celery",
+    "plant": "Apium graveolens",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh crisp stalk",
+    "litresPerKg": 300,
+    "defaultGrams": 60,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "leek": {
+    "aliases": [
+      "leeks",
+      "hara leek"
+    ],
+    "cropName": "Leek",
+    "plant": "Allium ampeloprasum",
+    "family": "Amaryllidaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh white-green shaft",
+    "litresPerKg": 300,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "shallot": {
+    "aliases": [
+      "shallots",
+      "sambar onion",
+      "small onion",
+      "chinna vengayam",
+      "madras onion",
+      "sanna eerulli",
+      "chota pyaz"
+    ],
+    "cropName": "Shallot / sambar onion",
+    "plant": "Allium cepa var. aggregatum",
+    "family": "Amaryllidaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh small bulb",
+    "litresPerKg": 300,
+    "defaultGrams": 50,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — closely aligned with bulb onion (272 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "spring onion": {
+    "aliases": [
+      "scallion",
+      "green onion",
+      "hara pyaz",
+      "onion greens",
+      "eerulli soppu",
+      "vengaya thaal"
+    ],
+    "cropName": "Spring onion / scallion",
+    "plant": "Allium fistulosum",
+    "family": "Amaryllidaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh green shoot",
+    "litresPerKg": 300,
+    "defaultGrams": 40,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — quick tender crop.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "zucchini": {
+    "aliases": [
+      "courgette",
+      "green zucchini",
+      "yellow squash"
+    ],
+    "cropName": "Zucchini / courgette",
+    "plant": "Cucurbita pepo",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh summer squash",
+    "litresPerKg": 300,
+    "defaultGrams": 120,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "red cabbage": {
+    "aliases": [
+      "purple cabbage"
+    ],
+    "cropName": "Red / purple cabbage",
+    "plant": "Brassica oleracea var. capitata f. rubra",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh dense head",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "kale": {
+    "aliases": [
+      "curly kale",
+      "tuscan kale",
+      "cavolo nero"
+    ],
+    "cropName": "Kale",
+    "plant": "Brassica oleracea var. sabellica",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh dark leaf",
+    "litresPerKg": 300,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "bok choy": {
+    "aliases": [
+      "pak choi",
+      "chinese cabbage",
+      "napa cabbage"
+    ],
+    "cropName": "Bok choy / Chinese cabbage",
+    "plant": "Brassica rapa subsp. chinensis",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh crisp stalk & leaf",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "brussels sprouts": {
+    "aliases": [
+      "brussel sprouts"
+    ],
+    "cropName": "Brussels sprouts",
+    "plant": "Brassica oleracea var. gemmifera",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh mini bud head",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "fenugreek leaves": {
+    "aliases": [
+      "methi",
+      "methi leaves",
+      "menthya soppu",
+      "venthaya keerai",
+      "kasuri methi",
+      "fresh methi"
+    ],
+    "cropName": "Fenugreek leaves (methi)",
+    "plant": "Trigonella foenum-graecum",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh leafy greens",
+    "litresPerKg": 300,
+    "defaultGrams": 50,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — quick 30-day winter green.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "coriander leaves": {
+    "aliases": [
+      "cilantro",
+      "dhaniya patta",
+      "hara dhaniya",
+      "kothambari soppu",
+      "kothamalli",
+      "coriander herb"
+    ],
+    "cropName": "Coriander leaves (cilantro)",
+    "plant": "Coriandrum sativum",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh aromatic leaf",
+    "litresPerKg": 300,
+    "defaultGrams": 15,
+    "fact": "Fresh leaf uses WFN’s vegetables benchmark (~300 L/kg) — far lighter than dried coriander seed (8,280 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "mint leaves": {
+    "aliases": [
+      "mint",
+      "pudina",
+      "puthina",
+      "spearmint",
+      "peppermint"
+    ],
+    "cropName": "Mint leaves (pudina)",
+    "plant": "Mentha spicata",
+    "family": "Lamiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh aromatic leaf",
+    "litresPerKg": 300,
+    "defaultGrams": 15,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — a perennial herb cut repeatedly all year.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "amaranth leaves": {
+    "aliases": [
+      "chaulai",
+      "dantu soppu",
+      "thandu keerai",
+      "red amaranth",
+      "harive soppu",
+      "lal saag"
+    ],
+    "cropName": "Amaranth greens (chaulai)",
+    "plant": "Amaranthus tricolor",
+    "family": "Amaranthaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh leafy green",
+    "litresPerKg": 300,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — thrives in Indian summer heat.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "drumstick leaves": {
+    "aliases": [
+      "moringa leaves",
+      "nugge soppu",
+      "murungai keerai",
+      "sahjan patta",
+      "moringa powder"
+    ],
+    "cropName": "Drumstick / moringa leaves",
+    "plant": "Moringa oleifera",
+    "family": "Moringaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh feathery leaflets",
+    "litresPerKg": 300,
+    "defaultGrams": 40,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — plucked year-round from rain-fed trees.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "mustard greens": {
+    "aliases": [
+      "sarson saag",
+      "sarson ka saag",
+      "sasive soppu",
+      "rai saag",
+      "gai choy"
+    ],
+    "cropName": "Mustard greens (sarson saag)",
+    "plant": "Brassica juncea",
+    "family": "Brassicaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh peppery leaves",
+    "litresPerKg": 300,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — far lighter than harvested mustard seed.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "baby corn": {
+    "aliases": [
+      "mini corn",
+      "babycorn"
+    ],
+    "cropName": "Baby corn",
+    "plant": "Zea mays",
+    "family": "Poaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "immature whole ear",
+    "litresPerKg": 300,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — harvested weeks before kernels mature.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "lotus stem": {
+    "aliases": [
+      "kamal kakdi",
+      "nadru",
+      "bhein",
+      "lotus root",
+      "thamarai thandu"
+    ],
+    "cropName": "Lotus stem (kamal kakdi)",
+    "plant": "Nelumbo nucifera",
+    "family": "Nelumbonaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh aquatic rhizome",
+    "litresPerKg": 300,
+    "defaultGrams": 90,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — grown inside natural lakes and ponds.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "water chestnut": {
+    "aliases": [
+      "singhara",
+      "paniphal",
+      "singhada",
+      "water caltrop",
+      "singhara atta"
+    ],
+    "cropName": "Water chestnut (singhara)",
+    "plant": "Trapa natans",
+    "family": "Lythraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh aquatic nut",
+    "litresPerKg": 300,
+    "defaultGrams": 90,
+    "fact": "Uses WFN’s global vegetables benchmark (~300 L/kg) — floats naturally across monsoon ponds.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "raw jackfruit": {
+    "aliases": [
+      "kathal",
+      "tender jackfruit",
+      "halasina kayi",
+      "palakkai",
+      "unripe jackfruit",
+      "enchore",
+      "phanas"
+    ],
+    "cropName": "Raw jackfruit (kathal)",
+    "plant": "Artocarpus heterophyllus",
+    "family": "Moraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "young unripe fleshy vegetable",
+    "litresPerKg": 300,
+    "defaultGrams": 130,
+    "fact": "Unripe jackfruit uses WFN’s global vegetables benchmark (~300 L/kg) — yields massively per rain-fed tree.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global vegetables benchmark: ~300 L/kg)"
+  },
+  "blueberry": {
+    "aliases": [
+      "blueberries",
+      "fresh blueberry"
+    ],
+    "cropName": "Blueberry",
+    "plant": "Vaccinium corymbosum",
+    "family": "Ericaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh berry",
+    "litresPerKg": 845,
+    "defaultGrams": 80,
+    "fact": "Blueberries average ~845 L/kg globally — more than double strawberries (347 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "raspberry": {
+    "aliases": [
+      "raspberries",
+      "fresh raspberry"
+    ],
+    "cropName": "Raspberry",
+    "plant": "Rubus idaeus",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh hollow aggregate berry",
+    "litresPerKg": 413,
+    "defaultGrams": 80,
+    "fact": "Raspberries take just ~413 L/kg globally — half the water of blueberries or apples.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cranberry": {
+    "aliases": [
+      "cranberries",
+      "dried cranberry"
+    ],
+    "cropName": "Cranberry (fresh)",
+    "plant": "Vaccinium macrocarpon",
+    "family": "Ericaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tart bog berry",
+    "litresPerKg": 276,
+    "defaultGrams": 60,
+    "fact": "Fresh cranberries take just ~276 L/kg globally — one of the lightest fruits in WFN tables.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "grapefruit": {
+    "aliases": [
+      "pomelo",
+      "chakotra",
+      "grape fruit"
+    ],
+    "cropName": "Grapefruit / pomelo",
+    "plant": "Citrus × paradisi",
+    "family": "Rutaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh citrus fruit",
+    "litresPerKg": 506,
+    "defaultGrams": 160,
+    "fact": "Grapefruit uses just ~506 L/kg globally — lighter on water than oranges (560 L/kg) or lemons (642 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "tangerine": {
+    "aliases": [
+      "mandarin",
+      "clementine",
+      "kinnow",
+      "satsuma",
+      "nagpur orange var"
+    ],
+    "cropName": "Tangerine / mandarin / kinnow",
+    "plant": "Citrus reticulata",
+    "family": "Rutaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh easy-peel citrus",
+    "litresPerKg": 748,
+    "defaultGrams": 120,
+    "fact": "Tangerines, mandarins, and kinnow average ~748 L/kg globally (WFN Report 47).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "lime": {
+    "aliases": [
+      "limes",
+      "kagzi nimbu",
+      "key lime",
+      "nimbu lime",
+      "lime juice"
+    ],
+    "cropName": "Lime (kagzi nimbu)",
+    "plant": "Citrus aurantiifolia",
+    "family": "Rutaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tart citrus",
+    "litresPerKg": 642,
+    "defaultGrams": 30,
+    "fact": "WFN Report 47 groups limes & lemons at ~642 L/kg globally.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "mangosteen": {
+    "aliases": [
+      "mangostin"
+    ],
+    "cropName": "Mangosteen",
+    "plant": "Garcinia mangostana",
+    "family": "Clusiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tropical fruit",
+    "litresPerKg": 1800,
+    "defaultGrams": 100,
+    "fact": "Counted in WFN’s mango/guava/mangosteen group at ~1,800 L/kg globally.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO group)"
+  },
+  "pomegranate": {
+    "aliases": [
+      "anar",
+      "dalimbe",
+      "madhulai",
+      "pomegranate seeds"
+    ],
+    "cropName": "Pomegranate (anar)",
+    "plant": "Punica granatum",
+    "family": "Lythraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh ruby arils",
+    "litresPerKg": 960,
+    "defaultGrams": 130,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg) — individual crop absent from WFN global summary.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "jackfruit": {
+    "aliases": [
+      "ripe jackfruit",
+      "halasina hannu",
+      "palapazham",
+      "chakka",
+      "fanas"
+    ],
+    "cropName": "Ripe jackfruit",
+    "plant": "Artocarpus heterophyllus",
+    "family": "Moraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh sweet golden bulb",
+    "litresPerKg": 960,
+    "defaultGrams": 130,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg) — giant rain-fed tree fruit.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "sapota": {
+    "aliases": [
+      "chikoo",
+      "chiku",
+      "sapodilla",
+      "sappota"
+    ],
+    "cropName": "Sapota (chikoo)",
+    "plant": "Manilkara zapota",
+    "family": "Sapotaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh malty sweet fruit",
+    "litresPerKg": 960,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "custard apple": {
+    "aliases": [
+      "sitaphal",
+      "sharifa",
+      "seethapazham",
+      "sugar apple",
+      "sweetsop"
+    ],
+    "cropName": "Custard apple (sitaphal)",
+    "plant": "Annona squamosa",
+    "family": "Annonaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh creamy fruit",
+    "litresPerKg": 960,
+    "defaultGrams": 120,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg) — grows wild on dry rocky Deccan hills.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "lychee": {
+    "aliases": [
+      "litchi",
+      "lichi"
+    ],
+    "cropName": "Lychee (litchi)",
+    "plant": "Litchi chinensis",
+    "family": "Sapindaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh aromatic fruit",
+    "litresPerKg": 960,
+    "defaultGrams": 100,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "jamun": {
+    "aliases": [
+      "indian blackberry",
+      "java plum",
+      "nerale hannu",
+      "naval pazham",
+      "jambul"
+    ],
+    "cropName": "Jamun (Indian blackberry)",
+    "plant": "Syzygium cumini",
+    "family": "Myrtaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh purple drupe",
+    "litresPerKg": 960,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg) — mostly wild rain-fed avenue trees.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "amla": {
+    "aliases": [
+      "indian gooseberry",
+      "nellikai",
+      "nellikkai",
+      "usirikaya",
+      "awla"
+    ],
+    "cropName": "Amla (Indian gooseberry)",
+    "plant": "Phyllanthus emblica",
+    "family": "Phyllanthaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tart berry",
+    "litresPerKg": 960,
+    "defaultGrams": 40,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg) — famously hardy dryland tree.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "muskmelon": {
+    "aliases": [
+      "cantaloupe",
+      "kharbooja",
+      "kharbuja",
+      "karbuj",
+      "kirni pazham",
+      "honeydew melon"
+    ],
+    "cropName": "Muskmelon / cantaloupe",
+    "plant": "Cucumis melo",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh netted melon",
+    "litresPerKg": 235,
+    "defaultGrams": 180,
+    "fact": "Uses WFN’s watermelon/melon benchmark (~235 L/kg) — crisp high-moisture summer fruit.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 watermelon/melon group"
+  },
+  "sweet lime": {
+    "aliases": [
+      "mosambi",
+      "mausambi",
+      "sathukudi",
+      "moosambi"
+    ],
+    "cropName": "Sweet lime (mosambi)",
+    "plant": "Citrus limetta",
+    "family": "Rutaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh mild citrus",
+    "litresPerKg": 560,
+    "defaultGrams": 150,
+    "fact": "Uses WFN’s sweet orange benchmark (~560 L/kg).",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 orange benchmark"
+  },
+  "dragon fruit": {
+    "aliases": [
+      "pitaya",
+      "kamalam"
+    ],
+    "cropName": "Dragon fruit (kamalam)",
+    "plant": "Selenicereus undatus",
+    "family": "Cactaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh cactus fruit",
+    "litresPerKg": 960,
+    "defaultGrams": 140,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg) — true desert cactus needs very little irrigation.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "passion fruit": {
+    "aliases": [
+      "passionfruit",
+      "krishna phal"
+    ],
+    "cropName": "Passion fruit",
+    "plant": "Passiflora edulis",
+    "family": "Passifloraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh tangy pulp & seeds",
+    "litresPerKg": 960,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s global fruit benchmark (~960 L/kg).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (global fruits benchmark: ~960–1,000 L/kg)"
+  },
+  "blackberry": {
+    "aliases": [
+      "blackberries"
+    ],
+    "cropName": "Blackberry",
+    "plant": "Rubus fruticosus",
+    "family": "Rosaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fresh dark berry",
+    "litresPerKg": 413,
+    "defaultGrams": 80,
+    "fact": "Uses WFN’s closely related raspberry figure (~413 L/kg).",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 raspberry"
+  },
+  "copra": {
+    "aliases": [
+      "dry coconut",
+      "khopra",
+      "kobbari",
+      "kopra",
+      "dried coconut"
+    ],
+    "cropName": "Copra (dried coconut kernel)",
+    "plant": "Cocos nucifera",
+    "family": "Arecaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "sun-dried white kernel",
+    "litresPerKg": 2093,
+    "defaultGrams": 30,
+    "fact": "WFN Report 47 puts dried copra at ~2,093 L/kg globally — 94% tropical rain.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "desiccated coconut": {
+    "aliases": [
+      "coconut powder",
+      "grated dry coconut",
+      "coconut flakes"
+    ],
+    "cropName": "Desiccated coconut (dehusked kernel)",
+    "plant": "Cocos nucifera",
+    "family": "Arecaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "shredded dried kernel",
+    "litresPerKg": 2687,
+    "defaultGrams": 25,
+    "fact": "Uses WFN’s dehusked coconut benchmark (~2,687 L/kg, 94% rain).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "coconut milk": {
+    "aliases": [
+      "thengai paal",
+      "nariyal doodh",
+      "thengina haalu",
+      "thin coconut milk"
+    ],
+    "cropName": "Coconut milk (50% water-press ratio)",
+    "plant": "Cocos nucifera",
+    "family": "Arecaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "pressed aqueous emulsion",
+    "litresPerKg": 1344,
+    "defaultGrams": 100,
+    "fact": "Derived from 50% dehusked coconut kernel (2,687 × 0.5 ≈ 1,344 L/kg, 94% rain) — rich yet mostly rainwater.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 coconut (50% ratio)"
+  },
+  "coconut cream": {
+    "aliases": [
+      "thick coconut milk",
+      "first press coconut milk"
+    ],
+    "cropName": "Coconut cream (75% press ratio)",
+    "plant": "Cocos nucifera",
+    "family": "Arecaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "rich first-press cream",
+    "litresPerKg": 2015,
+    "defaultGrams": 60,
+    "fact": "Derived from 75% dehusked coconut kernel (~2,015 L/kg, 94% tropical rain).",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 coconut (75% ratio)"
+  },
+  "cocoa beans": {
+    "aliases": [
+      "cacao",
+      "cacao nibs",
+      "cocoa nibs"
+    ],
+    "cropName": "Cocoa beans",
+    "plant": "Theobroma cacao",
+    "family": "Malvaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "fermented dried seed",
+    "litresPerKg": 19928,
+    "defaultGrams": 20,
+    "fact": "Fermented cocoa beans average ~19,928 L/kg globally (WFN Report 47) — 97% rainforest rainfall.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cocoa butter": {
+    "aliases": [
+      "cacao butter",
+      "white chocolate base"
+    ],
+    "cropName": "Cocoa butter",
+    "plant": "Theobroma cacao",
+    "family": "Malvaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "pressed pure plant fat",
+    "litresPerKg": 33938,
+    "defaultGrams": 15,
+    "fact": "Concentrating pure fat from cacao beans lifts cocoa butter to ~33,938 L/kg globally (WFN Report 47).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cocoa paste": {
+    "aliases": [
+      "cocoa liquor",
+      "unsweetened chocolate",
+      "baking chocolate"
+    ],
+    "cropName": "Cocoa paste / liquor",
+    "plant": "Theobroma cacao",
+    "family": "Malvaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "ground roasted cacao nibs",
+    "litresPerKg": 24238,
+    "defaultGrams": 20,
+    "fact": "WFN Report 47 puts pure cocoa paste/liquor at ~24,238 L/kg globally (97% green rain).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cocoa powder": {
+    "aliases": [
+      "cocoa",
+      "unsweetened cocoa",
+      "drinking chocolate powder",
+      "dutch cocoa"
+    ],
+    "cropName": "Cocoa powder",
+    "plant": "Theobroma cacao",
+    "family": "Malvaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "defatted milled cocoa solid",
+    "litresPerKg": 15636,
+    "defaultGrams": 10,
+    "fact": "Defatted cocoa powder averages ~15,636 L/kg globally (WFN Report 47) — lower than chocolate or cocoa butter.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "corn oil": {
+    "aliases": [
+      "maize oil",
+      "makka tel"
+    ],
+    "cropName": "Corn / maize oil",
+    "plant": "Zea mays",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "refined germ oil",
+    "litresPerKg": 2575,
+    "defaultGrams": 10,
+    "fact": "WFN Report 47 puts corn oil at just ~2,575 L/kg — one of the lowest-water cooking oils globally.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cottonseed oil": {
+    "aliases": [
+      "kapas oil",
+      "cotton seed oil"
+    ],
+    "cropName": "Cottonseed oil",
+    "plant": "Gossypium hirsutum",
+    "family": "Malvaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "refined seed oil",
+    "litresPerKg": 3957,
+    "defaultGrams": 10,
+    "fact": "Refined cottonseed oil averages ~3,957 L/kg globally (WFN Report 47) — widely used in Indian snacks and farsan.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "cottonseed": {
+    "aliases": [
+      "cotton seed",
+      "binola"
+    ],
+    "cropName": "Cottonseed",
+    "plant": "Gossypium hirsutum",
+    "family": "Malvaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole oilseed",
+    "litresPerKg": 4029,
+    "defaultGrams": 20,
+    "fact": "Whole cottonseed averages ~4,029 L/kg globally (WFN Report 47).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "rice bran oil": {
+    "aliases": [
+      "bran oil",
+      "rice oil"
+    ],
+    "cropName": "Rice bran oil (rice oil proxy)",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "extracted bran oil",
+    "litresPerKg": 2497,
+    "defaultGrams": 10,
+    "fact": "Uses WFN’s milled rice base (~2,497 L/kg) as an explicit proxy — co-product extracted from discarded milling bran.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 rice bran co-product"
+  },
+  "cane molasses": {
+    "aliases": [
+      "molasses",
+      "blackstrap molasses",
+      "treacle",
+      "sheera"
+    ],
+    "cropName": "Cane molasses",
+    "plant": "Saccharum officinarum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "viscous refining co-product",
+    "litresPerKg": 527,
+    "defaultGrams": 20,
+    "fact": "WFN Report 47 puts cane molasses at just ~527 L/kg — less than a third of refined sugar because it is a co-product.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "jaggery": {
+    "aliases": [
+      "gud",
+      "bella",
+      "vellam",
+      "palm jaggery",
+      "karupatti",
+      "mishri",
+      "rock sugar",
+      "raw sugar",
+      "panela",
+      "muscovado",
+      "gur",
+      "brown sugar"
+    ],
+    "cropName": "Jaggery / unrefined cane sugar",
+    "plant": "Saccharum officinarum",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "boiled unrefined block/crystal",
+    "litresPerKg": 1782,
+    "defaultGrams": 20,
+    "fact": "Uses WFN’s cane sugar benchmark (~1,782 L/kg globally) — traditional unrefined sweetening with sugarcane juice boiled open-pan.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "melon seed": {
+    "aliases": [
+      "magaz",
+      "char magaz",
+      "watermelon seed",
+      "muskmelon seed",
+      "melon seeds"
+    ],
+    "cropName": "Melon seed (magaz)",
+    "plant": "Citrullus lanatus",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "hulled dried seed kernel",
+    "litresPerKg": 5184,
+    "defaultGrams": 15,
+    "fact": "WFN Report 47 puts dried melon seeds (magaz) at ~5,184 L/kg globally — great creamy gravy thickener using far less water than cashews (14,218 L/kg)!",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "flaxseed": {
+    "aliases": [
+      "flax seed",
+      "linseed",
+      "alsi",
+      "agase beeja",
+      "ali vidhai"
+    ],
+    "cropName": "Flaxseed / linseed (alsi)",
+    "plant": "Linum usitatissimum",
+    "family": "Linaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "whole dried seed",
+    "litresPerKg": 3671,
+    "defaultGrams": 15,
+    "fact": "Whole alsi seeds take ~3,671 L/kg globally — under half of pressed linseed oil (9,415 L/kg).",
+    "source": "Global crop water footprint assessment (Mekonnen & Hoekstra framework)"
+  },
+  "pumpkin seed": {
+    "aliases": [
+      "pepita",
+      "pepitas",
+      "kaddu beej"
+    ],
+    "cropName": "Pumpkin seed (pepita)",
+    "plant": "Cucurbita pepo",
+    "family": "Cucurbitaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "hulled green seed",
+    "litresPerKg": 5184,
+    "defaultGrams": 20,
+    "fact": "Uses WFN’s melon seed benchmark (~5,184 L/kg) as an explicit cucurbit-seed proxy.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 melon seed"
+  },
+  "fox nuts": {
+    "aliases": [
+      "makhana",
+      "phool makhana",
+      "lotus seed",
+      "gorgon nut",
+      "thamarai vidhai"
+    ],
+    "cropName": "Fox nuts / makhana (pond seed)",
+    "plant": "Euryale ferox",
+    "family": "Nymphaeaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "popped aquatic seed",
+    "litresPerKg": 2497,
+    "defaultGrams": 25,
+    "fact": "Dry popped makhana uses milled grain baseline proxy (~2,497 L/kg) — harvested by hand from rain-fed Bihar ponds.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 popped grain benchmark (crop absent from WFN)"
+  },
+  "milk powder": {
+    "aliases": [
+      "whole milk powder",
+      "dairy whitener",
+      "powdered milk",
+      "dry milk"
+    ],
+    "cropName": "Whole milk powder",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "spray-dried milk solids",
+    "litresPerKg": 4745,
+    "defaultGrams": 25,
+    "fact": "WFN Report 48 puts whole milk powder at ~4,745 L/kg — spray-drying concentrates ~8 L of milk into 1 kg of powder.",
+    "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
+  },
+  "skimmed milk powder": {
+    "aliases": [
+      "skim milk powder",
+      "smp",
+      "nonfat dry milk"
+    ],
+    "cropName": "Skimmed milk powder",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "defatted dried milk solids",
+    "litresPerKg": 4309,
+    "defaultGrams": 25,
+    "fact": "WFN Report 48 puts skimmed milk powder at ~4,309 L/kg globally.",
+    "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
+  },
+  "buttermilk": {
+    "aliases": [
+      "chaas",
+      "majjige",
+      "moru",
+      "spiced buttermilk",
+      "neer mor",
+      "mattha"
+    ],
+    "cropName": "Buttermilk / chaas (1:2 diluted curd)",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "diluted fermented milk drink",
+    "litresPerKg": 340,
+    "defaultGrams": 200,
+    "fact": "Derived from 1:2 curd-to-water Indian chaas (~340 L/kg) — cooling glass uses just ~68 L, a third of straight milk.",
+    "source": "Derived from Mekonnen & Hoekstra (2010), WFN Report 48 milk (1:2 dilution)"
+  },
+  "lassi": {
+    "aliases": [
+      "sweet lassi",
+      "salted lassi",
+      "mango lassi base"
+    ],
+    "cropName": "Lassi (3:4 curd blend)",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "blended yogurt beverage",
+    "litresPerKg": 765,
+    "defaultGrams": 250,
+    "fact": "Derived from 75% yogurt ratio (~765 L/kg) based on WFN milk (1,020 L/kg).",
+    "source": "Derived from Mekonnen & Hoekstra (2010), WFN Report 48 milk (75% ratio)"
+  },
+  "cream": {
+    "aliases": [
+      "malai",
+      "fresh cream",
+      "heavy cream",
+      "whipping cream",
+      "double cream",
+      "sour cream"
+    ],
+    "cropName": "Fresh cream / malai (proxy)",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "skimmed milk fat emulsion",
+    "litresPerKg": 2600,
+    "defaultGrams": 30,
+    "fact": "Midpoint proxy between milk (1,020 L/kg) and butter (5,553 L/kg) at ~2,600 L/kg.",
+    "source": "Proxy: Mekonnen & Hoekstra (2010), WFN Report 48 milk-to-butterfat midpoint"
+  },
+  "khoa": {
+    "aliases": [
+      "mawa",
+      "khoya",
+      "pal kova",
+      "kunda"
+    ],
+    "cropName": "Khoa / mawa (4:1 reduced milk)",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "slow-reduced milk solids",
+    "litresPerKg": 4080,
+    "defaultGrams": 50,
+    "fact": "Slow-boiling ~4 L of whole milk into 1 kg of khoa concentrates WFN milk (1,020 L/kg) to ~4,080 L/kg.",
+    "source": "Derived from Mekonnen & Hoekstra (2010), WFN Report 48 milk (4:1 reduction)"
+  },
+  "condensed milk": {
+    "aliases": [
+      "milkmaid",
+      "sweetened condensed milk",
+      "evaporated milk"
+    ],
+    "cropName": "Sweetened condensed milk",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "reduced sweetened milk",
+    "litresPerKg": 2420,
+    "defaultGrams": 40,
+    "fact": "Derived from ~2 L milk + sugar (~2,420 L/kg) using WFN Report 47/48 figures.",
+    "source": "Derived from Mekonnen & Hoekstra (2010), WFN Report 48 milk + Mekonnen & Hoekstra (2011), WFN Report 47 sugar"
+  },
+  "buffalo milk": {
+    "aliases": [
+      "bhains ka doodh",
+      "emme haalu",
+      "erumai paal"
+    ],
+    "cropName": "Buffalo milk (bovine proxy)",
+    "plant": "Not a plant (animal dairy)",
+    "family": "Dairy",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "whole fresh liquid milk",
+    "litresPerKg": 1020,
+    "defaultGrams": 180,
+    "fact": "Uses WFN’s bovine milk benchmark (~1,020 L/kg globally) — water buffaloes are grouped with cattle in WFN Report 48.",
+    "source": "Mekonnen & Hoekstra (2010), WFN Report 48"
+  },
+  "peanut butter": {
+    "aliases": [
+      "groundnut butter",
+      "moongphali butter"
+    ],
+    "cropName": "Peanut butter",
+    "plant": "Arachis hypogaea",
+    "family": "Fabaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "roasted ground nut paste",
+    "litresPerKg": 2782,
+    "defaultGrams": 25,
+    "fact": "Matches WFN peanuts (~2,782 L/kg) — under a fifth the water of almond butter!",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "almond milk": {
+    "aliases": [
+      "badam milk",
+      "badam doodh"
+    ],
+    "cropName": "Almond milk (5% almond ratio)",
+    "plant": "Prunus dulcis",
+    "family": "Rosaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "blended strained nut drink",
+    "litresPerKg": 805,
+    "defaultGrams": 200,
+    "fact": "Derived from 5% shelled almond (16,095 × 0.05 ≈ 805 L/kg) — lighter than dairy milk, though oat or soy milk are far lower.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 almond (5% ratio)"
+  },
+  "rice milk": {
+    "aliases": [
+      "rice drink"
+    ],
+    "cropName": "Rice milk (10% rice ratio)",
+    "plant": "Oryza sativa",
+    "family": "Poaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "blended grain beverage",
+    "litresPerKg": 250,
+    "defaultGrams": 200,
+    "fact": "Derived from 10% milled rice ratio (~250 L/kg) — roughly a quarter the water of dairy milk.",
+    "source": "Derived from Mekonnen & Hoekstra (2011), WFN Report 47 rice (10% ratio)"
+  },
+  "soy sauce": {
+    "aliases": [
+      "soya sauce",
+      "shoyu",
+      "tamari"
+    ],
+    "cropName": "Soy sauce (fermented proxy)",
+    "plant": "Glycine max",
+    "family": "Fabaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "brewed liquid seasoning",
+    "litresPerKg": 680,
+    "defaultGrams": 10,
+    "fact": "Derived from dilute fermented soybean & wheat brine (~680 L/kg) — a 10 g splash is under 7 L.",
+    "source": "Proxy: derived from Mekonnen & Hoekstra (2011), WFN Report 47 soybean & wheat"
+  },
+  "vinegar": {
+    "aliases": [
+      "sirka",
+      "white vinegar",
+      "apple cider vinegar",
+      "rice vinegar",
+      "balsamic vinegar"
+    ],
+    "cropName": "Vinegar (dilute grain/fruit proxy)",
+    "plant": "Oryza sativa / Malus domestica",
+    "family": "Processed",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "fermented dilute acid liquid",
+    "litresPerKg": 250,
+    "defaultGrams": 10,
+    "fact": "Dilute 5% acetic acid vinegar uses ~250 L/kg proxy — a kitchen splash uses under 3 L.",
+    "source": "Proxy: Mekonnen & Hoekstra (2011), WFN Report 47 dilute grain/fruit fermentation"
+  },
+  "tap water": {
+    "aliases": [
+      "water",
+      "drinking water",
+      "paani",
+      "neeru",
+      "thanni",
+      "boiled water"
+    ],
+    "cropName": "Drinking / cooking water (direct)",
+    "plant": "Not a plant (freshwater)",
+    "family": "Mineral",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "direct potable water",
+    "litresPerKg": 1,
+    "defaultGrams": 250,
+    "fact": "Direct drinking/cooking water counts 1:1 — 1 kg (1 litre) equals exactly 1 L on the bill.",
+    "source": "Direct physical volume (1 L = 1 kg)"
+  },
+  "cumin seed": {
+    "aliases": [
+      "cumin",
+      "jeera",
+      "zeera",
+      "jeerige",
+      "seeragam",
+      "cumin powder",
+      "jeera powder"
+    ],
+    "cropName": "Cumin seed (jeera, FAO 711 group)",
+    "plant": "Cuminum cyminum",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried aromatic seed",
+    "litresPerKg": 8280,
+    "defaultGrams": 3,
+    "fact": "Counted in WFN/FAO 711 spice group (~8,280 L/kg) — one 3 g tadka spoon adds ~25 L.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711 spice group)"
+  },
+  "caraway": {
+    "aliases": [
+      "shahi jeera",
+      "shah jeera",
+      "kala jeera",
+      "imperial cumin",
+      "caraway seed"
+    ],
+    "cropName": "Caraway / shahi jeera (FAO 711 group)",
+    "plant": "Carum carvi",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried slender seed",
+    "litresPerKg": 8280,
+    "defaultGrams": 2,
+    "fact": "Grouped under WFN/FAO 711 (~8,280 L/kg globally).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711 spice group)"
+  },
+  "anise": {
+    "aliases": [
+      "aniseed",
+      "anise seed"
+    ],
+    "cropName": "Anise seed (FAO 711 group)",
+    "plant": "Pimpinella anisum",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried sweet seed",
+    "litresPerKg": 8280,
+    "defaultGrams": 2,
+    "fact": "Shares WFN/FAO 711 (~8,280 L/kg globally) with fennel, coriander & cumin.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711 spice group)"
+  },
+  "juniper berries": {
+    "aliases": [
+      "juniper berry"
+    ],
+    "cropName": "Juniper berries (FAO 711 group)",
+    "plant": "Juniperus communis",
+    "family": "Cupressaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried piney cone-berry",
+    "litresPerKg": 8280,
+    "defaultGrams": 2,
+    "fact": "Grouped inside WFN/FAO 711 (~8,280 L/kg globally).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 711 spice group)"
+  },
+  "white pepper": {
+    "aliases": [
+      "safed mirch",
+      "bili menasu",
+      "vellai milagu"
+    ],
+    "cropName": "White pepper (Piper spp.)",
+    "plant": "Piper nigrum",
+    "family": "Piperaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "peeled soaked dried berry",
+    "litresPerKg": 7611,
+    "defaultGrams": 2,
+    "fact": "Same vine as black pepper — WFN Report 47 FAO 687 averages ~7,611 L/kg.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "dry ginger": {
+    "aliases": [
+      "saunth",
+      "sonth",
+      "sukku",
+      "ginger powder",
+      "ona shunti"
+    ],
+    "cropName": "Dry ginger (saunth / sukku)",
+    "plant": "Zingiber officinale",
+    "family": "Zingiberaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried milled rhizome",
+    "litresPerKg": 1657,
+    "defaultGrams": 3,
+    "fact": "Uses WFN Report 47 ginger (FAO 720: ~1,657 L/kg, 92% rainwater).",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "black cardamom": {
+    "aliases": [
+      "badi elaichi",
+      "moti elaichi",
+      "kali elaichi",
+      "dodd yalakki",
+      "periya elakkai"
+    ],
+    "cropName": "Black cardamom (FAO 702 group)",
+    "plant": "Amomum subulatum",
+    "family": "Zingiberaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "smoke-dried dark pod",
+    "litresPerKg": 34319,
+    "defaultGrams": 2,
+    "fact": "Shares WFN FAO 702 (~34,319 L/kg, 89% rain) with green cardamom, nutmeg & mace.",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47 (FAO 702)"
+  },
+  "garam masala": {
+    "aliases": [
+      "biryani masala",
+      "chana masala",
+      "pav bhaji masala",
+      "chaat masala",
+      "curry masala",
+      "meat masala",
+      "kitchen king"
+    ],
+    "cropName": "Garam / mixed Indian masala (blend)",
+    "plant": "Mixed spices blend",
+    "family": "Spice Blend",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "toasted ground spice blend",
+    "litresPerKg": 18000,
+    "defaultGrams": 3,
+    "fact": "Transparent weighted blend estimate (~18,000 L/kg) of WFN coriander, cumin, pepper, cinnamon, clove & cardamom.",
+    "source": "Blend estimate from Mekonnen & Hoekstra (2011), WFN Report 47 spice averages"
+  },
+  "sambar powder": {
+    "aliases": [
+      "sambar masala",
+      "sambar podi",
+      "huli pudi",
+      "bisi bele bath powder"
+    ],
+    "cropName": "Sambar powder / huli pudi (blend)",
+    "plant": "Mixed spices & roasted dal",
+    "family": "Spice Blend",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "roasted spice-dal powder",
+    "litresPerKg": 7500,
+    "defaultGrams": 5,
+    "fact": "Transparent blend estimate (~7,500 L/kg) of WFN coriander, dry chili, pepper, turmeric & split dal.",
+    "source": "Blend estimate from Mekonnen & Hoekstra (2011), WFN Report 47 spice & pulse averages"
+  },
+  "rasam powder": {
+    "aliases": [
+      "rasam podi",
+      "saaru pudi",
+      "milagu rasam powder"
+    ],
+    "cropName": "Rasam powder / saaru pudi (blend)",
+    "plant": "Mixed pepper, coriander & cumin",
+    "family": "Spice Blend",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "coarse roasted spice powder",
+    "litresPerKg": 7600,
+    "defaultGrams": 4,
+    "fact": "Transparent blend estimate (~7,600 L/kg) of WFN black pepper, coriander, cumin & dry chili.",
+    "source": "Blend estimate from Mekonnen & Hoekstra (2011), WFN Report 47 spice averages"
+  },
+  "saffron": {
+    "aliases": [
+      "kesar",
+      "zafran",
+      "kumkuma",
+      "kungumappoo"
+    ],
+    "cropName": "Saffron (kesar)",
+    "plant": "Crocus sativus",
+    "family": "Iridaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried flower stigma",
+    "litresPerKg": null,
+    "defaultGrams": 1,
+    "fact": "Saffron is harvested by hand from delicate crocus blooms; absent from WFN Report 47, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "bay leaf": {
+    "aliases": [
+      "tej patta",
+      "tejpata",
+      "indian bay leaf",
+      "biryani leaf",
+      "tamalpatra",
+      "biryani elai"
+    ],
+    "cropName": "Bay leaf (tej patta)",
+    "plant": "Cinnamomum tamala",
+    "family": "Lauraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried aromatic leaf",
+    "litresPerKg": null,
+    "defaultGrams": 1,
+    "fact": "Minor tree-leaf spice absent from WFN Report 47, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "fenugreek seed": {
+    "aliases": [
+      "methi dana",
+      "methi seed",
+      "menthya",
+      "venthayam",
+      "mendi"
+    ],
+    "cropName": "Fenugreek seed (methi dana)",
+    "plant": "Trigonella foenum-graecum",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried bitter seed",
+    "litresPerKg": null,
+    "defaultGrams": 2,
+    "fact": "Not indexed separately in WFN Report 47, so kept honestly uncounted rather than guessed.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "poppy seed": {
+    "aliases": [
+      "khus khus",
+      "khas khas",
+      "gasagase",
+      "kasakasa",
+      "posto"
+    ],
+    "cropName": "Poppy seed (khus khus / posto)",
+    "plant": "Papaver somniferum",
+    "family": "Papaveraceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried tiny seed",
+    "litresPerKg": null,
+    "defaultGrams": 5,
+    "fact": "Absent from WFN Report 47 appendix, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "carom seed": {
+    "aliases": [
+      "ajwain",
+      "omam",
+      "oma",
+      "ajmo",
+      "bishop weed"
+    ],
+    "cropName": "Carom seed (ajwain)",
+    "plant": "Trachyspermum ammi",
+    "family": "Apiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried pungent seed",
+    "litresPerKg": null,
+    "defaultGrams": 2,
+    "fact": "Absent from WFN Report 47, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "nigella seed": {
+    "aliases": [
+      "kalonji",
+      "mangrail",
+      "karunjeeragam",
+      "black onion seed"
+    ],
+    "cropName": "Nigella seed (kalonji)",
+    "plant": "Nigella sativa",
+    "family": "Ranunculaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried jet-black seed",
+    "litresPerKg": null,
+    "defaultGrams": 2,
+    "fact": "Absent from WFN Report 47, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "tamarind": {
+    "aliases": [
+      "imli",
+      "hunase",
+      "puli",
+      "tamarind pulp",
+      "tamarind paste"
+    ],
+    "cropName": "Tamarind (imli)",
+    "plant": "Tamarindus indica",
+    "family": "Fabaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried sour pod pulp",
+    "litresPerKg": null,
+    "defaultGrams": 15,
+    "fact": "Tree-pod spice absent from WFN Report 47, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "kokum": {
+    "aliases": [
+      "punarpuli",
+      "amsul",
+      "garcinia"
+    ],
+    "cropName": "Kokum",
+    "plant": "Garcinia indica",
+    "family": "Clusiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "sun-dried sour rind",
+    "litresPerKg": null,
+    "defaultGrams": 5,
+    "fact": "Regional Western Ghats fruit absent from WFN Report 47, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "amchur": {
+    "aliases": [
+      "dry mango powder",
+      "aamchur",
+      "mango powder"
+    ],
+    "cropName": "Amchur (dried unripe mango)",
+    "plant": "Mangifera indica",
+    "family": "Anacardiaceae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "sun-dried sour mango powder",
+    "litresPerKg": null,
+    "defaultGrams": 3,
+    "fact": "Dried unripe mango spice — absent as standalone WFN entry, so kept honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "honey": {
+    "aliases": [
+      "shahad",
+      "jenu",
+      "then",
+      "raw honey"
+    ],
+    "cropName": "Honey",
+    "plant": "Not a plant (bee product)",
+    "family": "Apiculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "natural nectar syrup",
+    "litresPerKg": null,
+    "defaultGrams": 15,
+    "fact": "WFN crop and livestock tables omit apiculture, so honey stays honestly uncounted.",
+    "source": "Not counted — absent from WFN Report 47/48"
+  },
+  "duck": {
+    "aliases": [
+      "duck meat",
+      "roast duck",
+      "kuttanad duck"
+    ],
+    "cropName": "Duck meat (poultry proxy)",
+    "plant": "Not a plant (livestock)",
+    "family": "Livestock",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "raw poultry meat",
+    "litresPerKg": 4325,
+    "defaultGrams": 130,
+    "fact": "Uses WFN’s broiler poultry benchmark (~4,325 L/kg, 82% rain) as an explicit proxy.",
+    "source": "Proxy: Mekonnen & Hoekstra (2010), WFN Report 48 poultry benchmark"
+  },
+  "turkey": {
+    "aliases": [
+      "turkey meat",
+      "roast turkey"
+    ],
+    "cropName": "Turkey meat (poultry proxy)",
+    "plant": "Not a plant (livestock)",
+    "family": "Livestock",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "raw poultry meat",
+    "litresPerKg": 4325,
+    "defaultGrams": 130,
+    "fact": "Uses WFN’s poultry meat benchmark (~4,325 L/kg, 82% green water) as an explicit proxy.",
+    "source": "Proxy: Mekonnen & Hoekstra (2010), WFN Report 48 poultry benchmark"
+  },
+  "tempeh": {
+    "aliases": [
+      "fermented soy cake"
+    ],
+    "cropName": "Tempeh (fermented whole soy)",
+    "plant": "Glycine max",
+    "family": "Fabaceae",
+    "category": "processed",
+    "isAnimalProduct": false,
+    "processingLevel": "fermented whole soybean block",
+    "litresPerKg": 2145,
+    "defaultGrams": 100,
+    "fact": "Whole fermented soybeans closely match WFN’s soybean figure (~2,145 L/kg, 91% green rain) — half the water of chicken!",
+    "source": "Mekonnen & Hoekstra (2011), WFN Report 47"
+  },
+  "trout": {
+    "aliases": [
+      "rainbow trout",
+      "farmed trout"
+    ],
+    "cropName": "Trout (farmed freshwater)",
+    "plant": "Not a plant (aquaculture)",
+    "family": "Aquaculture",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "edible fillet",
+    "litresPerKg": 110,
+    "defaultGrams": 130,
+    "fact": "Farmed trout uses just ~110 L/kg direct farm-gate freshwater (Gephart et al. 2021, Nature) — lightest farmed finfish.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "mussels": {
+    "aliases": [
+      "mussel",
+      "farmed mussels",
+      "green mussel",
+      "kallummakkaya"
+    ],
+    "cropName": "Mussels (farmed bivalve)",
+    "plant": "Perna viridis",
+    "family": "Bivalvia",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "shelled marine mollusk",
+    "litresPerKg": 0,
+    "defaultGrams": 100,
+    "fact": "Farmed bivalves need zero freshwater, feed, or land (Gephart et al. 2021) — one of Earth’s cleanest proteins.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "oysters": {
+    "aliases": [
+      "oyster",
+      "farmed oysters"
+    ],
+    "cropName": "Oysters (farmed bivalve)",
+    "plant": "Crassostrea gigas",
+    "family": "Bivalvia",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "shelled marine mollusk",
+    "litresPerKg": 0,
+    "defaultGrams": 100,
+    "fact": "Filter-feeding oysters use 0 L/kg direct freshwater and clean coastal water as they grow.",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "clams": {
+    "aliases": [
+      "clam",
+      "tisrya",
+      "maruvai",
+      "matti",
+      "kakka"
+    ],
+    "cropName": "Clams (farmed/wild bivalve)",
+    "plant": "Meretrix meretrix",
+    "family": "Bivalvia",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "shelled marine mollusk",
+    "litresPerKg": 0,
+    "defaultGrams": 100,
+    "fact": "Coastal clams need 0 L/kg direct freshwater and zero commercial feed (Gephart et al. 2021).",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "seaweed": {
+    "aliases": [
+      "nori",
+      "wakame",
+      "kelp",
+      "kombu",
+      "dulse",
+      "sea lettuce"
+    ],
+    "cropName": "Seaweed (farmed macroalgae)",
+    "plant": "Porphyra / Saccharina",
+    "family": "Macroalgae",
+    "category": "crop",
+    "isAnimalProduct": false,
+    "processingLevel": "dried ocean frond",
+    "litresPerKg": 0,
+    "defaultGrams": 10,
+    "fact": "Ocean-farmed seaweed needs 0 L/kg freshwater, zero fertilizer, and zero land (Gephart et al. 2021).",
+    "source": "Gephart et al. (2021), Nature / Our World in Data"
+  },
+  "tuna": {
+    "aliases": [
+      "wild tuna",
+      "choora",
+      "skipjack",
+      "yellowfin tuna"
+    ],
+    "cropName": "Wild tuna (capture fishery)",
+    "plant": "Thunnus spp.",
+    "family": "Marine Fish",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "wild marine fillet / steak",
+    "litresPerKg": 0,
+    "defaultGrams": 130,
+    "fact": "Wild-caught ocean fish uses virtually 0 L/kg direct freshwater (fuel & boat emissions are tracked separately from water footprint).",
+    "source": "Gephart et al. (2021), Nature / capture fishery (near-zero direct freshwater)"
+  },
+  "mackerel": {
+    "aliases": [
+      "bangda",
+      "ayala",
+      "indian mackerel",
+      "ayila"
+    ],
+    "cropName": "Indian mackerel / bangda (wild)",
+    "plant": "Rastrelliger kanagurta",
+    "family": "Marine Fish",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "wild marine fillet / steak",
+    "litresPerKg": 0,
+    "defaultGrams": 130,
+    "fact": "Wild-caught ocean fish uses virtually 0 L/kg direct freshwater (fuel & boat emissions are tracked separately from water footprint).",
+    "source": "Gephart et al. (2021), Nature / capture fishery (near-zero direct freshwater)"
+  },
+  "sardine": {
+    "aliases": [
+      "mathi",
+      "tarli",
+      "pedvey",
+      "chaala",
+      "pilchard"
+    ],
+    "cropName": "Sardine / mathi (wild)",
+    "plant": "Sardinella longiceps",
+    "family": "Marine Fish",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "wild marine fillet / steak",
+    "litresPerKg": 0,
+    "defaultGrams": 130,
+    "fact": "Wild-caught ocean fish uses virtually 0 L/kg direct freshwater (fuel & boat emissions are tracked separately from water footprint).",
+    "source": "Gephart et al. (2021), Nature / capture fishery (near-zero direct freshwater)"
+  },
+  "cod": {
+    "aliases": [
+      "wild cod",
+      "cod fillet"
+    ],
+    "cropName": "Cod (wild capture fishery)",
+    "plant": "Gadus morhua",
+    "family": "Marine Fish",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "wild marine fillet / steak",
+    "litresPerKg": 0,
+    "defaultGrams": 130,
+    "fact": "Wild-caught ocean fish uses virtually 0 L/kg direct freshwater (fuel & boat emissions are tracked separately from water footprint).",
+    "source": "Gephart et al. (2021), Nature / capture fishery (near-zero direct freshwater)"
+  },
+  "pomfret": {
+    "aliases": [
+      "paplet",
+      "vaval",
+      "manji",
+      "white pomfret",
+      "black pomfret"
+    ],
+    "cropName": "Pomfret / paplet (wild)",
+    "plant": "Pampus argenteus",
+    "family": "Marine Fish",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "wild marine fillet / steak",
+    "litresPerKg": 0,
+    "defaultGrams": 130,
+    "fact": "Wild-caught ocean fish uses virtually 0 L/kg direct freshwater (fuel & boat emissions are tracked separately from water footprint).",
+    "source": "Gephart et al. (2021), Nature / capture fishery (near-zero direct freshwater)"
+  },
+  "kingfish": {
+    "aliases": [
+      "surmai",
+      "seer fish",
+      "vanjaram",
+      "anjal",
+      "neymeen"
+    ],
+    "cropName": "Kingfish / surmai (wild)",
+    "plant": "Scomberomorus commerson",
+    "family": "Marine Fish",
+    "category": "animal",
+    "isAnimalProduct": true,
+    "processingLevel": "wild marine fillet / steak",
+    "litresPerKg": 0,
+    "defaultGrams": 130,
+    "fact": "Wild-caught ocean fish uses virtually 0 L/kg direct freshwater (fuel & boat emissions are tracked separately from water footprint).",
+    "source": "Gephart et al. (2021), Nature / capture fishery (near-zero direct freshwater)"
   }
 }

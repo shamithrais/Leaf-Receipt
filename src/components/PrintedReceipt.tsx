@@ -56,8 +56,6 @@ interface PrintedReceiptProps {
   onSaveToDay: (slotLabel: string) => void;
   onWasteChange: (pct: number) => void;
   onScaleChange?: (scale: number) => void;
-  onPlayStamp: () => void;
-  onPlayPaper: () => void;
   reducedMotion: boolean;
   skipIntro?: boolean;
 }
@@ -90,8 +88,6 @@ export function PrintedReceipt({
   onSaveToDay,
   onWasteChange,
   onScaleChange,
-  onPlayStamp,
-  onPlayPaper,
   reducedMotion,
   skipIntro = false,
 }: PrintedReceiptProps) {
@@ -177,7 +173,6 @@ export function PrintedReceipt({
       } else if (!stampShown) {
         setStampShown(true);
         setPadShake(true);
-        onPlayStamp();
         window.setTimeout(() => setPadShake(false), 260);
       }
     };
@@ -202,7 +197,6 @@ export function PrintedReceipt({
 
   const handleToggleTear = (e?: React.MouseEvent | React.KeyboardEvent) => {
     if (e) e.stopPropagation();
-    onPlayPaper();
     setTearProgress(0);
     setStubTorn((prev) => !prev);
   };
@@ -221,7 +215,6 @@ export function PrintedReceipt({
     if (pct >= 0.85) {
       tearDragStartX.current = null;
       setTearProgress(0);
-      onPlayPaper();
       setStubTorn(true);
     }
   };
@@ -232,19 +225,16 @@ export function PrintedReceipt({
   };
 
   const handleSwapClick = (swap: SwapSuggestion) => {
-    onPlayPaper();
     setFallingLeafKey((k) => k + 1);
     onApplySwap(swap);
   };
 
   const handleWasteSelect = (pct: number) => {
-    onPlayPaper();
     setWastePercent(pct);
     onWasteChange(pct);
   };
 
   const handleSaveSlot = (slot: string) => {
-    onPlayStamp();
     onSaveToDay(slot);
     setSlotPickerOpen(false);
     setSavedNotice(
@@ -514,10 +504,7 @@ export function PrintedReceipt({
                 <button
                   key={m}
                   type="button"
-                  onClick={() => {
-                    onPlayPaper();
-                    setMultiplier(m);
-                  }}
+                  onClick={() => setMultiplier(m)}
                   aria-pressed={multiplier === m}
                   className={`min-h-[30px] px-2 border font-semibold cursor-pointer transition-colors ${
                     multiplier === m
@@ -530,10 +517,7 @@ export function PrintedReceipt({
               ))}
               <button
                 type="button"
-                onClick={() => {
-                  onPlayPaper();
-                  setYearlyWeekly((prev) => !prev);
-                }}
+                onClick={() => setYearlyWeekly((prev) => !prev)}
                 aria-pressed={yearlyWeekly}
                 className={`min-h-[30px] px-2.5 border font-semibold cursor-pointer transition-colors ml-1 ${
                   yearlyWeekly
@@ -727,10 +711,7 @@ export function PrintedReceipt({
                     <button
                       key={unit}
                       type="button"
-                      onClick={() => {
-                        onPlayPaper();
-                        setEqUnit(unit);
-                      }}
+                      onClick={() => setEqUnit(unit)}
                       aria-pressed={eqUnit === unit}
                       className={`min-h-[34px] px-2.5 text-xs font-semibold cursor-pointer transition-colors ${
                         eqUnit === unit

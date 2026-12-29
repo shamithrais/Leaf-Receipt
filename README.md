@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Three.js-r188-27348B?style=flat-square&logo=threedotjs&logoColor=FBF1EE" alt="Three.js r188" />
   <img src="https://img.shields.io/badge/TypeScript-7.0-3A7D44?style=flat-square&logo=typescript&logoColor=FBF1EE" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-v4-2B59A2?style=flat-square&logo=tailwindcss&logoColor=FBF1EE" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/Foods_Indexed-68_(64_Counted)-B3263A?style=flat-square" alt="68 Foods Indexed" />
+  <img src="https://img.shields.io/badge/Foods_Indexed-287_(275_Counted)-B3263A?style=flat-square" alt="287 Foods Indexed" />
   <img src="https://img.shields.io/badge/Languages-EN_|_HI_|_KN_|_TA-634024?style=flat-square" alt="4 Languages" />
 </p>
 
@@ -154,7 +154,7 @@ Instead of asking a language model to guess water numbers, Leaf Receipt **splits
 </div>
 
 - **Fast server-side breakdown (`/api/breakdown`)** uses `gemini-3.5-flash-lite` with `thinking_level: 'minimal'`, a compact JSON-only prompt, in-memory LRU caching, and per-IP rate limiting.
-- **Honest accounting:** out of **68** indexed foods in `data/foods.json`, **64** have verified litres/kg footprints and **4** are transparently marked `"not counted"` rather than guessed.
+- **Honest accounting:** out of **287** indexed foods in `data/foods.json`, **275** have verified litres/kg footprints (with sub-`0.1 L` precision so trace items like salt display `0.03 L` or `< 0.01 L`) and **12** herbs/resins/items lacking reliable global averages are transparently marked `"not counted"` rather than guessed.
 - **Zero exposed keys:** `GEMINI_API_KEY` stays strictly server-side in Express (`server.ts`) or Vercel Serverless Functions (`api/breakdown.ts`).
 
 ---
@@ -168,20 +168,24 @@ Every bar below is computed directly from `data/foods.json`, `src/data/cropDetai
 </div>
 
 <details>
-<summary><strong>View exact preset meal breakdown table (8 dishes)</strong></summary>
+<summary><strong>View exact preset meal breakdown table (10 dishes)</strong></summary>
 
 <br />
 
 | Preset Meal | Total Water | Buckets (`15 L`) | Green (Rain) | Blue (Irrigation) | Grey (Clean-up) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Chicken biryani | **1,080 L** | 72 | 78% | 11% | 11% |
-| Margherita pizza | **864 L** | 58 | 78% | 14% | 8% |
-| Paneer tikka with roti | **848 L** | 57 | 80% | 11% | 9% |
-| 2 masala dosa &amp; filter coffee | **844 L** | 56 | 81% | 11% | 8% |
-| Idli sambar | **603 L** | 40 | 75% | 14% | 11% |
-| Dal tadka &amp; 2 roti | **523 L** | 35 | 74% | 14% | 12% |
-| Masala chai &amp; toast | **322 L** | 21 | 79% | 13% | 8% |
+| Chicken biryani | **1,204 L** | 80 | 79% | 11% | 10% |
+| 2 masala dosa &amp; filter coffee\* | **844 L** | 56 | 81% | 11% | 8% |
+| Paneer tikka with roti | **844 L** | 56 | 80% | 11% | 9% |
+| Margherita pizza | **827 L** | 55 | 79% | 13% | 8% |
+| Idli sambar\* | **636 L** | 42 | 78% | 11% | 11% |
+| Dal tadka &amp; 2 roti | **533 L** | 36 | 79% | 9% | 12% |
+| Rava idli\* | **449 L** | 30 | 78% | 13% | 9% |
+| Masala chai &amp; toast | **356 L** | 24 | 80% | 12% | 8% |
+| Rava upma\* | **269 L** | 18 | 73% | 15% | 12% |
 | 1 fresh apple | **123 L** | 8 | 68% | 16% | 16% |
+
+<sub>\*Partial total — includes curry leaves, which remain honestly marked <em>not counted</em>.</sub>
 
 </details>
 
@@ -196,14 +200,14 @@ Every bar below is computed directly from `data/foods.json`, `src/data/cropDetai
 - **Scrollable 3D Hero Story** — Continuous Three.js camera from banana leaf to crop fields to a particle-swarm pink receipt, with `Play the story` &amp; `Skip to the bill`.
 - **Custom Dish Breakdown** — Type any meal and watch raw ingredients resolve via `/api/breakdown`, with client + server caching and instant shortcuts for built-in presets.
 - **Interactive Kirana Receipt** — Toggle portion multipliers (`×1`, `×2`, `×4`, `Yearly 52×`), simulate food waste with `Left on plate`, and inspect Green/Blue/Grey splits.
-- **Tear-Off Carbon Stub** — Tactile perforation interaction, receipt sound cues, rubber-stamp accents, and print-ready `@media print` styling.
-- **One-Tap Ingredient Swaps** — Swap high-water ingredients for lower-footprint alternatives and watch totals update live.
+- **Tear-Off Carbon Stub** — Tactile perforation interaction, rubber-stamp accents, and print-ready `@media print` styling.
+- **One-Tap Ingredient Swaps** — 44 verified equal-weight swaps let you replace high-water staples with lower-footprint alternatives and watch totals update live.
 
     </td>
     <td width="50%" valign="top">
 
 - **4 Languages** — Instant switching across English (`EN`), Hindi (`HI`), Kannada (`KN`), and Tamil (`TA`).
-- **Botanical Plant Passports** — Rich plant cards for all 68 foods covering taxonomy, vegetation type, ideal climate, soil, harvest season, and regional growth.
+- **Botanical Plant Passports** — Rich plant cards for all 287 foods covering taxonomy, vegetation type, ideal climate, soil, harvest season, and regional growth.
 - **Meal Battle Mode** — Pit two meals head-to-head to visualize total litres, bucket counts, and composition differences.
 - **Today's Day Roll** — Persistent local-only daily receipt roll stored in `localStorage` (no account or database required).
 - **Accessible Motion &amp; Export** — Respects `prefers-reduced-motion`, adapts tightly for mobile screens, and exports clean PNG receipts via `html2canvas-pro`.
@@ -232,9 +236,9 @@ Every bar below is computed directly from `data/foods.json`, `src/data/cropDetai
 ```text
 .
 ├── api/
-│   └── breakdown.ts               # Vercel serverless endpoint (fast cached meal breakdown)
+│   └── breakdown.ts               # Self-contained Vercel serverless endpoint (287 synced foods)
 ├── data/
-│   └── foods.json                 # 68 foods (64 counted WFN footprints, 4 uncounted)
+│   └── foods.json                 # 287 foods (275 counted footprints, 12 uncounted)
 ├── docs/readme/                   # Animated SVGs & verified README screenshots
 ├── public/assets/aistudio/        # Transparent Leaf Receipt brand logo & media assets
 ├── src/
@@ -255,8 +259,8 @@ Every bar below is computed directly from `data/foods.json`, `src/data/cropDetai
 │   ├── data/
 │   │   ├── botanicalProfiles.ts   # Taxonomy, vegetation & growing info
 │   │   ├── cropDetails.ts         # Regional crop notes & water profiles
-│   │   ├── sampleMeals.ts         # 8 built-in preset meals
-│   │   └── swaps.ts               # Lower-footprint swap suggestions
+│   │   ├── sampleMeals.ts         # 10 built-in preset meals
+│   │   └── swaps.ts               # 44 verified equal-weight swap rules
 │   ├── utils/
 │   │   ├── leafReceiptScene.ts    # Three.js r188 scene, lighting & camera choreography
 │   │   ├── breakdownService.ts    # Shared Gemini Flash-Lite service + LRU cache + rate limit
@@ -264,12 +268,11 @@ Every bar below is computed directly from `data/foods.json`, `src/data/cropDetai
 │   │   ├── heroStoryData.ts       # Story meal totals & field captions
 │   │   ├── foods.ts               # Food lookup helpers
 │   │   ├── dayRoll.ts             # localStorage roll persistence
-│   │   ├── sound.ts               # Subtle tactile receipt sounds
 │   │   ├── waterCalc.test.ts      # Water calculation unit tests
 │   │   └── heroStoryData.test.ts  # Hero story data consistency tests
 │   └── App.tsx                    # App shell, navigation, caching & preset shortcut
 ├── server.ts                      # Express dev/prod server mounting Vite middleware
-├── vercel.json                    # Bundles data/foods.json into /api/breakdown + SPA rewrite
+├── vercel.json                    # SPA rewrite routing non-/api paths to index.html
 ├── .env.example                   # Environment variable template (no secrets)
 └── package.json
 ```
@@ -325,15 +328,18 @@ This repo is pre-configured for zero-friction Vercel deployment:
 
 1. Push the repository to GitHub and import it into **Vercel**.
 2. In **Project Settings → Environment Variables**, add `GEMINI_API_KEY` (keep it as a server-side secret — no `VITE_` prefix).
-3. Vercel automatically detects `vercel.json`, which bundles `data/foods.json` inside the serverless function `api/breakdown.ts` and rewrites all client routes to `index.html`.
+3. Vercel automatically detects `vercel.json`, which routes non-`/api/*` requests to `index.html`. `api/breakdown.ts` is fully self-contained with all **287** ingredient names synced inline and requires no local JSON bundling.
 4. Deploy — custom meal breakdowns run fast via `/api/breakdown` with in-memory caching, and built-in presets load immediately.
 
 ---
 
 ## Data Sources &amp; Credits
 
-- **Water Footprint Data:** Mekonnen, M. M. &amp; Hoekstra, A. Y. (2010–2011), *Water Footprint Network* global average Green, Blue, and Grey water footprints for crops and animal products.
-- **Methodology Transparency:** Four minor ingredients in `data/foods.json` without reliable global footprints are explicitly displayed as `"not counted"` so totals never invent fake precision.
+- **Crops &amp; Derived Products (WFN):** Mekonnen, M. M. &amp; Hoekstra, A. Y. (2011), *The green, blue and grey water footprint of crops and derived crop products*, HESS / WFN Report Series No. 47.
+- **Livestock &amp; Dairy (WFN):** Mekonnen, M. M. &amp; Hoekstra, A. Y. (2010), *The green, blue and grey water footprint of farm animals and animal products*, UNESCO-IHE WFN Report Series No. 48.
+- **Aquaculture &amp; Seafood:** Gephart, J. A. et al. (2021), *Environmental performance of blue foods*, *Nature* 597, 360–365 (via Our World in Data, farm-gate freshwater use).
+- **Mineral Salt (LCA):** Zoutman / Ekopak peer-reviewed industry LCA — **11 L/kg** (`11.3 m³/t`) for vacuum-evaporated mined table salt vs. **0.2 L/kg** (`0.18 m³/t`) for solar-evaporated sea salt.
+- **Methodology Transparency:** Group entries (e.g., cardamom/nutmeg/mace under FAO 702; coriander/fennel/star anise under FAO 711) and explicit proxies (e.g., turmeric from ginger, ghee from butter, paneer from cheese) are labeled on the receipt and Method page. **12** items without verified published global averages (*curry leaves, asafoetida, saffron, bay leaf, fenugreek seed, poppy seed, carom seed, nigella seed, tamarind, kokum, amchur, honey*) remain honestly marked `"not counted"`.
 - **Botanical Profiles:** Compiled in `src/data/botanicalProfiles.ts` and `src/data/cropDetails.ts` for educational Plant Passports and waiting-screen field notes.
 - **Visual Design:** Inspired by everyday South Asian **pink kirana bill-books**, ruled ledger lines, rubber stamps, and banana-leaf meals.
 

@@ -13,7 +13,6 @@ interface IngredientEditorProps {
   onChangeItems: (items: IngredientItem[]) => void;
   onPrintBill: () => void;
   onBack: () => void;
-  onPlayTick: () => void;
   reducedMotion: boolean;
 }
 
@@ -28,7 +27,6 @@ export function IngredientEditor({
   onChangeItems,
   onPrintBill,
   onBack,
-  onPlayTick,
   reducedMotion,
 }: IngredientEditorProps) {
   const [pickerOpen, setPickerOpen] = useState(items.length === 0);
@@ -42,7 +40,6 @@ export function IngredientEditor({
   };
 
   const adjustGrams = (id: string, delta: number) => {
-    onPlayTick();
     onChangeItems(
       items.map((item) => {
         if (item.id !== id) return item;
@@ -60,12 +57,10 @@ export function IngredientEditor({
   };
 
   const removeItem = (id: string) => {
-    onPlayTick();
     onChangeItems(items.filter((item) => item.id !== id));
   };
 
   const addItemByName = (name: string) => {
-    onPlayTick();
     const cleaned = name.trim().toLowerCase();
     if (!cleaned) return;
     const matched = lookupFood(cleaned, FOODS_DB);

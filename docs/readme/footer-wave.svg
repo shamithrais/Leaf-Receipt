@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Leaf Receipt serrated tear-off footer">
+  <style>
+    @keyframes floatLeaf {
+      0%, 100% { transform: translateY(0px) rotate(-6deg); }
+      50% { transform: translateY(-6px) rotate(6deg); }
+    }
+    .leaf-bob { transform-box: fill-box; transform-origin: center; animation: floatLeaf 4.2s ease-in-out infinite; }
+    .leaf-bob2 { transform-box: fill-box; transform-origin: center; animation: floatLeaf 5.1s ease-in-out 1s infinite; }
+  </style>
+
+  <!-- Serrated top edge -->
+  <path d="M0,18 L24,0 L48,18 L72,0 L96,18 L120,0 L144,18 L168,0 L192,18 L216,0 L240,18 L264,0 L288,18 L312,0 L336,18 L360,0 L384,18 L408,0 L432,18 L456,0 L480,18 L504,0 L528,18 L552,0 L576,18 L600,0 L624,18 L648,0 L672,18 L696,0 L720,18 L744,0 L768,18 L792,0 L816,18 L840,0 L864,18 L888,0 L912,18 L936,0 L960,18 L984,0 L1008,18 L1032,0 L1056,18 L1080,0 L1104,18 L1128,0 L1152,18 L1176,0 L1200,18 V120 H0 Z" fill="#1F5C46"/>
+
+  <!-- Subtle leaf silhouettes -->
+  <path class="leaf-bob" d="M120,68 C134,46 160,46 172,68 C160,78 134,78 120,68 Z" fill="#8cbf4a" opacity="0.7"/>
+  <path class="leaf-bob2" d="M1028,64 C1042,42 1068,42 1080,64 C1068,74 1042,74 1028,64 Z" fill="#8cbf4a" opacity="0.7"/>
+
+  <text x="600" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#F6DCD6">
+    Every meal starts in soil, rain, and sunlight.
+  </text>
+  <text x="600" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FBF1EE" opacity="0.82" letter-spacing="1">
+    LEAF RECEIPT  ·  WATER FOOTPRINT NETWORK (2010–2011)  ·  1 BUCKET = 15 L
+  </text>
+</svg>

@@ -1,9 +1,4 @@
 {
-  "functions": {
-    "api/breakdown.ts": {
-      "includeFiles": "data/foods.json"
-    }
-  },
   "rewrites": [
     {
       "source": "/((?!api/).*)",
